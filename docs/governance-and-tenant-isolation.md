@@ -6,9 +6,9 @@
 
 [![Multi-Tenant RBAC](../assets/badges/multi-tenant-rbac0.svg)](#multi-tenant-context-survives-asynchronous-execution)
 
-[![Tenant authority](../assets/diagrams/authority.png)](../assets/diagrams/authority.png)
+[![Two tenants use separately scoped admission, assignment and evidence reads, even on shared infrastructure.](../assets/diagrams/authority.png)](../assets/diagrams/authority.png)
 
-*Conceptual architecture · Tenant authority*
+*Conceptual architecture · Two tenants use separately scoped admission, assignment and evidence reads, even on shared infrastructure.*
 
 ## Multi-tenant context survives asynchronous execution
 
@@ -28,7 +28,7 @@ Concurrency can be limited at relevant scopes such as provider, model, operation
 
 ## How rights follow work
 
-The SDK transport presents a bearer JWT or the supported access context. Server-side RBAC resolves the actor, tenant and allowed operations. A shared deployment can assign several tenants to capacity, a dedicated deployment can reserve a boundary for one, and a hybrid deployment combines both. Admission persists the selected scope for asynchronous work.
+The SDK transport supplies authentication outside workflow payloads. The server checks the bearer JWT and any required access context for the operation. Server-side role-based access control (RBAC) resolves the actor, tenant and allowed operations. A shared deployment can assign several tenants to capacity, a dedicated deployment can reserve a boundary for one, and a hybrid deployment combines both. Admission persists the selected scope for asynchronous work.
 
 | Decision | Required check |
 |---|---|
@@ -36,6 +36,10 @@ The SDK transport presents a bearer JWT or the supported access context. Server-
 | Dispatch or recover | Check assignment, current owner, worker authority and tenant group before mutation. |
 | Read or control | Scope journals, artifacts, diagnostics, event subscriptions, replay, approval and cancellation to the authorized work. |
 | Operate infrastructure | Confirm operator rights and target identity again at execution time. |
+
+## Three different permissions
+
+An operator may be able to inspect input size and placement while lacking permission to download the file. A reviewer needs access to the exact pending decision. A recovery operator needs authority over the affected physical member. A Console login or event subscription cannot substitute for those checks.
 
 ## Compose an execution policy
 

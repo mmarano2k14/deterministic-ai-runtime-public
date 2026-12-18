@@ -6,9 +6,9 @@
 
 [![Pinned functions](../assets/badges/pinned-functions0.svg)](#a-client-selects-work-the-receiver-selects-a-compatible-worker)
 
-[![Client and worker choice](../assets/diagrams/languages.png)](../assets/diagrams/languages.png)
+[![A compatible worker runs pinned code. The journal retains its accepted result until the DAG applies it.](../assets/diagrams/workers.png)](../assets/diagrams/workers.png)
 
-*Conceptual architecture · Client and worker choice*
+*Illustrative execution flow · A compatible worker runs pinned code. The journal retains its accepted result until the DAG applies it.*
 
 Python and TypeScript sources and compiled .NET assemblies execute against immutable publication and dependency material. Supported packaging includes Python wheel bundles, locked Node bundles, and managed .NET assembly closures. Runtime execution does not dynamically resolve packages from a public registry.
 

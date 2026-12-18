@@ -6,9 +6,9 @@
 
 [![Versioned input](../assets/badges/versioned-input0.svg)](#a-decision-stays-attached-to-the-work-that-was-reviewed)
 
-[![One decision, one wait](../assets/diagrams/review.png)](../assets/diagrams/review.png)
+[![Policy requires review. The Runtime persists the wait, checks the reviewer and applies accepted input to the same execution.](../assets/diagrams/review.png)](../assets/diagrams/review.png)
 
-*Illustrative execution flow · One decision, one wait*
+*Illustrative execution flow · Policy requires review. The Runtime persists the wait, checks the reviewer and applies accepted input to the same execution.*
 
 Human Approval is an execution capability. An application can require a person to review a proposed action, resolve an ambiguity, accept a conclusion, or provide missing information before the workflow proceeds.
 

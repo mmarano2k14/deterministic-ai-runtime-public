@@ -6,15 +6,18 @@
 
 [![Crash Recovery](../assets/badges/crash-recovery0.svg)](#recover-the-original-work)
 
-[![A new owner for the same work](../assets/diagrams/recovery.png)](../assets/diagrams/recovery.png)
+[![Runtime A loses ownership after step one. Runtime B resumes step two under the same execution identity.](../assets/diagrams/recovery.png)](../assets/diagrams/recovery.png)
 
-*Illustrative execution flow · A new owner for the same work*
+*Illustrative execution flow · Runtime A loses ownership after step one. Runtime B resumes step two under the same execution identity.*
 
 Crash recovery is organized around durable work and exact failure scope. The system must distinguish a failed physical receiver from the execution it was carrying, and identify which other work was never affected.
 
 ## Recover the original work
 
-For an in-flight DAG, recovery retains the original `ExecutionId` while physical placement or the local attempt can change. Work that was accepted but lost from a process-local queue is redispatched from its durable shared identity.
+For an in-flight DAG, recovery retains the original `ExecutionId` while physical placement or the local attempt can change. The local-queue case starts earlier. Shared admission succeeded, but the receiver disappeared before a DAG began. Recovery preserves the `SharedRunId`, clears the failed placement and selects eligible capacity. The replacement starts a new `ExecutionId` because no prior execution existed.
+
+> [!NOTE]
+> Start an investigation with the shared receipt. Use the execution ID to check continuity only after the DAG has started. The [Docker SDK matrix](validation-and-evidence.md#hosted-execution) exercised both paths.
 
 Recovery follows six checks.
 
@@ -22,7 +25,7 @@ Recovery follows six checks.
 2. Identify the exact affected membership and work inventory.
 3. Acquire the native recovery authority for that inventory.
 4. Establish or select authorized replacement capacity.
-5. Resume existing execution state or redispatch undispatched shared work.
+5. Resume existing execution state or redispatch accepted work lost from the local queue.
 6. Record the transition and verify the resulting state and retained evidence.
 
 Multiple observers may see the same failure. Mutation remains protected by claims, leases, epochs, and conditional state changes. A late worker result cannot grant an obsolete receiver permission to advance the DAG.

@@ -6,9 +6,9 @@
 
 [![Replay & Audit](../assets/badges/replay-audit0.svg)](#what-replay-checks)
 
-[![Audit a retained execution](../assets/diagrams/replay.png)](../assets/diagrams/replay.png)
+[![Audit replay compares retained fingerprints. The ledger, trace and forensics explain how the recorded outcome arose.](../assets/diagrams/replay.png)](../assets/diagrams/replay.png)
 
-*Conceptual architecture · Audit a retained execution*
+*Conceptual architecture · Audit replay compares retained fingerprints. The ledger, trace and forensics explain how the recorded outcome arose.*
 
 Recovery continues interrupted work. Replay examines retained execution state and the decisions and results that led to it.
 

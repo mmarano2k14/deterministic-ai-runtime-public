@@ -6,9 +6,9 @@
 
 [![HTTP + gRPC](../assets/badges/http-grpc0.svg)](#from-queue-to-claim)
 
-[![Runtime architecture](../assets/diagrams/platform.png)](../assets/diagrams/platform.png)
+[![The queue pump retains work when capacity is unavailable and reserves an eligible receiver when a slot opens.](../assets/diagrams/dispatch.png)](../assets/diagrams/dispatch.png)
 
-*Conceptual architecture · Runtime architecture*
+*Illustrative execution flow · The queue pump retains work when capacity is unavailable and reserves an eligible receiver when a slot opens.*
 
 Consider a burst of requests when all receivers are occupied. QueueFirst admission gives the caller a durable SharedRun identity before a worker becomes available. The Shared Runtime Controller can track that work while capacity changes.
 
@@ -21,6 +21,10 @@ Consider a burst of requests when all receivers are occupied. QueueFirst admissi
 | Select | Discovery and heartbeats describe members, readiness and reported slots. Reservation checks current authority and capacity before assignment. |
 | Dispatch | Persist the exact placement and address the receiver through a local, HTTP or gRPC provider. An accepted dispatch still needs execution evidence. |
 | Schedule | The receiver evaluates graph dependencies. Workers claim ready steps within their individual limits. |
+
+## When acknowledgement is lost
+
+A committed enqueue can outlive its response. In the lost-acknowledgement scenario, reconciliation recovered the original child receipt, placement and enqueue decision. The provider was called once. A second submission under a new key would describe a different request and defeat that safeguard.
 
 ## Why free slots can coexist with queued work
 

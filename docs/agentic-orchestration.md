@@ -6,9 +6,9 @@
 
 [![Dynamic Child DAG](../assets/badges/dynamic-child-dag0.svg)](#from-results-to-the-next-wave)
 
-[![A child returns a result](../assets/diagrams/delegation.png)](../assets/diagrams/delegation.png)
+[![Parent A parks while child B delegates to C. The result returns through B and wakes A once.](../assets/diagrams/delegation.png)](../assets/diagrams/delegation.png)
 
-*Illustrative execution flow · A child returns a result*
+*Illustrative execution flow · Parent A parks while child B delegates to C. The result returns through B and wakes A once.*
 
 A static Child DAG binds a known subgraph at publication. Dynamic delegation lets a discovery step choose the next authorized work after it sees a result.
 
@@ -18,7 +18,7 @@ A parent might inspect one document, find a contradiction, request another sourc
 
 A governed publication contains a catalogue of permitted child publications and their immutable references. A discovery function evaluates the available results and proposes a wave of children. The Runtime validates and records the proposal before admitting native child executions.
 
-A wave has a call site, generation, and logical child identities. Reconciliation refers to that original intent. A repeated or interrupted request must not silently manufacture an unrelated child or select a different publication version.
+The Runtime derives a deterministic child identity from the parent invocation, call site and generation. It freezes the selected child definition and input for recovery. Reconciliation refers to that original intent. A repeated or interrupted request must not silently manufacture an unrelated child or select a different publication version.
 
 The discovery function decides what work would be useful. The Runtime owns the authority to create the children, associate them with the parent, join their results, and schedule continuation.
 
@@ -44,9 +44,20 @@ The parent and child reuse the same native queue, claim, control, recovery, and 
 
 The governed qualification includes a **root, child, and grandchild**, with result-driven progression, inherited limits, exact waits, cancellation, receiver replacement, and retained recursive replay across both Runtime Pool models over HTTP and gRPC.
 
+## Two failures around a wake
+
+| Receiver loss | What the replacement needs |
+|---|---|
+| Child completed, wake absent | Reconcile the retained child result, create the outstanding wake and consume it once. |
+| Wake applied, delivery still pending | Deliver the existing queue item to a compatible receiver in the same assignment. Preserve the continuation, parent step version and child result. |
+
+Both cases ran over HTTP and gRPC in process and Kubernetes pools. The first scenario reached a replay-ready parent with one child. The second preserved the original continuation after the parent step had already advanced.
+
 ## When two requests race
 
-Concurrent clients can propose the same intent. The admission record binds the accepted definition, input and parent. An identical retry resolves the original child. A conflicting input or pin is refused. Closing the parent prevents fresh admissions while existing obligations drain.
+Three independently started .NET, TypeScript and Python clients submitted one child intent concurrently. All three reconciled the same receipt. The admission record binds the accepted definition, input and parent. An identical retry resolves the original child. A conflicting input or pin is refused. Closing the parent prevents fresh admissions while existing obligations drain.
+
+In a separate cancellation exercise, a new intent was refused both during drain and after cancellation. Repeating the cancellation confirmed the stored decision. Another test followed cancellation through a parent, child and grandchild.
 
 The explicitly configured Debug/Test host exercised waves of zero, one and three children, a follow-up wave, and a parent, child and grandchild. A separate restart case admitted three siblings with a single concurrent reservation. Inherited depth and deadline checks refused further expansion. These are scenario settings. The host must explicitly enable governed expansion.
 

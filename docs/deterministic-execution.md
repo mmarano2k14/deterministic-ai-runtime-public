@@ -6,9 +6,9 @@
 
 [![Deterministic DAG](../assets/badges/deterministic-dag0.svg)](#from-definition-to-result)
 
-[![Parallel work, one join](../assets/diagrams/dag.png)](../assets/diagrams/dag.png)
+[![Text extraction and metadata checks can run in parallel. Both must finish before the result commits.](../assets/diagrams/dag.png)](../assets/diagrams/dag.png)
 
-*Illustrative execution flow · Parallel work, one join*
+*Illustrative execution flow · Text extraction and metadata checks can run in parallel. Both must finish before the result commits.*
 
 A directed acyclic graph (DAG) connects operations through dependencies. Independent steps can progress concurrently. Dependent steps wait for the required state and results. The engine coordinates durable step state, atomic claims, retry, waiting, cancellation, retention, and terminal convergence.
 
@@ -21,6 +21,7 @@ Logical identities follow work across physical attempts.
 | `TenantId` | The durable tenant boundary. |
 | `SharedRunId` | Work accepted by shared orchestration, including work awaiting dispatch. |
 | `ExecutionId` | The durable DAG execution. |
+| Step within an execution | The logical operation whose claims and attempts may change while its committed result stays attached to the graph. |
 | `LocalRunId` | A Runtime-local physical execution attempt. |
 | `RuntimeInstanceId` | An independently selectable unit of trusted Runtime capacity. |
 | Pool, host, and Pod identities | The physical placement and failure boundaries around that capacity. |
@@ -33,7 +34,7 @@ Logical identities follow work across physical attempts.
 
 Graph validation resolves step names and dependencies and rejects cycles. Configuration selects handlers, context helpers and policies. Compilation binds the published pipeline to function versions, dependency material and input contracts. Pinning keeps a later deployment from changing the meaning of a running step.
 
-For example, a parser and a metadata checker can run in parallel after a document arrives. Each worker acquires an atomic claim before starting. The merge waits for both required results and uses their declared roles even if metadata arrives first. This fan-out and fan-in also works for sequential chains with a single predecessor.
+For example, a parser and a metadata checker can run in parallel after a document arrives. Each worker acquires an atomic claim before starting. The merge waits for both required results and uses their declared roles even if metadata arrives first. In a sequential chain, each dependent step waits for its single predecessor.
 
 | Event | Scheduler response |
 |---|---|
@@ -41,6 +42,10 @@ For example, a parser and a metadata checker can run in parallel after a documen
 | An owner stops renewing its lease | Check eligibility and fence stale writes. Reclaiming ownership has separate accounting from handler retries. |
 | A concurrency limit binds | Defer eligible work until a step, worker or runtime slot becomes available. Distributed throttles can also protect a shared provider. |
 | Control requests a pause | Keep progress at a durable boundary and check control state before advancing. |
+
+## Retry, resume or inspect?
+
+A transient provider timeout can consume a policy-defined retry. A worker that disappears requires an ownership check. A parent waiting for a person or a child needs its recorded wake. Each path consults the retained step state before advancing. Once a result is committed, an audit can inspect the recorded output without invoking the provider again.
 
 ## Context and integration
 

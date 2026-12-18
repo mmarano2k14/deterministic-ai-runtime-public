@@ -4,15 +4,17 @@
 
 **Which scenarios ran, on which topology, and what did they measure?**
 
-[![Recorded scenarios](../assets/badges/recorded-scenarios0.svg)](validation-and-evidence.md)
+[![Recorded scenarios](../assets/badges/recorded-scenarios0.svg)](#native-adversarial-recovery-matrix)
 
-[![A new owner for the same work](../assets/diagrams/recovery.png)](../assets/diagrams/recovery.png)
+[![The native matrix counts 36 rows, dynamic delegation counts 28 cells and Docker SDK execution counts 37 scenarios.](../assets/diagrams/evidence.png)](../assets/diagrams/evidence.png)
 
-*Illustrative execution flow · A new owner for the same work*
+*Recorded qualification scopes · The native matrix counts 36 rows, dynamic delegation counts 28 cells and Docker SDK execution counts 37 scenarios.*
 
 [![36/36 adversarial](../assets/badges/36-36-adversarial2.svg)](validation-and-evidence.md#native-adversarial-recovery-matrix) [![28/28 dynamic](../assets/badges/28-28-dynamic2.svg)](validation-and-evidence.md#governed-delegation) [![37/37 Docker SDK](../assets/badges/37-37-docker-sdk2.svg)](validation-and-evidence.md#hosted-execution)
 
 Each result belongs to a recorded local scenario. The units vary from test cases to complete executions. A replay proof checks retained state. Ownership checks cover recorded transitions. Neither measures every instant of ownership or predicts service availability.
+
+[Native matrix](#native-adversarial-recovery-matrix) · [Delegation](#governed-delegation) · [Warm capacity](#warm-capacity) · [Hosted execution](#hosted-execution) · [Clients](#installed-clients) · [Console](#console-and-applications)
 
 ## Native adversarial recovery matrix
 
@@ -37,7 +39,7 @@ Across **36/36** rows, the campaign recorded 3,888 recursive child executions in
 | Recovered shared runs | 288 |
 | Process-kill identity-continuity proofs | 72 / 72 |
 
-The campaign verifies the selected schedules and logical-step accounting. It does not enumerate every possible concurrency interleaving or prove universal external-effect uniqueness.
+Together, the parent and child counts total **5,184 executions** and **263,088 logical steps**. The replay denominator covers parents only. The campaign verifies the selected schedules and logical-step accounting. It does not enumerate every possible concurrency interleaving or prove universal external-effect uniqueness.
 
 ## Governed delegation
 
@@ -57,6 +59,8 @@ Receiver-loss scenarios on both sides of wake delivery retained the child result
 
 The gRPC ProcessHostPool exercised **35 reusable slots** across two cycles per scenario. Automatic parent failure and an external parent kill were separate runs. Each recorded 1,400 DAGs, 70,000 logical steps and twelve exact recoveries.
 
+Each scenario included two child failures and two parent failures. [Compare physical pool sizes](runtime-pools.md#capacity-in-context).
+
 The historical P35 process stress profile recorded 35/35 cases per transport on HTTP and gRPC. Each transport exercised 105 tenants, 315 executions of 50 steps, 70 process kills and 210 recoveries. The number 35 has a different meaning in these two campaigns.
 
 A separate saturated restart test interrupted one Docker Control Plane with nine active executions per pool over gRPC. The test recorded eighteen original completions with unchanged owners. This is a single-controller restart observation. It does not establish active-active failover.
@@ -64,6 +68,26 @@ A separate saturated restart test interrupted one Docker Control Plane with nine
 ## Hosted execution
 
 **37/37 Docker scenarios** used ProcessHostPool. They covered the nine client and worker pairings, pinning and dependencies, policy families, nested children, effect evidence, cancellation, recovery and result acceptance. Container isolation and image checks covered selected cases only.
+
+<details><summary>How the 37 Docker scenarios divide across eleven families</summary>
+
+| Family | Passed |
+|---|---:|
+| Client and worker language pairs | 9 |
+| Publication pins and dependency packaging | 6 |
+| Concurrency, retry and delegation policies | 3 |
+| Nested published child graphs | 3 |
+| Confirmed and uncertain MCP effects | 2 |
+| Active execution cancellation | 3 |
+| In-flight recovery and local queue redispatch | 2 |
+| Invocation journal acceptance and duplicates | 2 |
+| Trusted process or container selection | 2 |
+| Host runtime or OCI image selection | 2 |
+| Client dependency isolation | 3 |
+
+The four provider and image selection cases check isolation choices independently of the nine language pairs. The image selection cases concern worker packaging, separate from document transfer.
+
+</details>
 
 | Separate Kubernetes case | Recorded outcome |
 |---|---|
@@ -84,11 +108,20 @@ These offline installation tests cover one retained standard package set. SHA-25
 
 ## Console and applications
 
-The recorded Console build passed production compilation, type checks, 288 targeted tests, a distinct nine-test Operations suite and eight Console checks. Browser journeys covered the operational interface. The later artifact explorer and initial payload projections have a separate contract and fixture scope.
+The recorded Console build passed production compilation, type checks, 288 targeted tests, a distinct nine-test Operations suite and eight Console checks. In a Chrome session, the execution tree grew from two identities to three. The selected child, evidence subtree, ledger filter, focus and scroll position survived the update. The authorized response confirmed two parent links and depths zero through two. The later artifact explorer and initial payload projections have a separate contract and fixture scope.
 
 The documentary application’s 41 focused tests used controlled responses and a simulated clock for receipt continuity and shared observation deadlines. The interactive three-language demonstrations used real Runtime execution and human input.
 
-See [artifact evidence](artifacts-and-large-payloads.md) for separate cross-language transfers, terminal readbacks, document DAGs and the bounded restart after result acceptance.
+## Artifact evidence
+
+| Exercise | What the record establishes |
+|---|---|
+| [Dedicated hosts](artifacts-and-large-payloads.md#dedicated-host-results) | Four native admissions, twelve terminal reads across three SDKs and six verified downloads |
+| [Local transfer](artifacts-and-large-payloads.md#local-process-pool) | Three cross-language transfers with byte and digest checks, independent of execution |
+| [Local document DAG](artifacts-and-large-payloads.md#local-process-pool) | Three SDK clients, each with a distinct 15-step completion and terminal Watch snapshot |
+| [Loopback restart](artifacts-and-large-payloads.md#after-result-acceptance) | One receiver interruption after acceptance, with fourteen applied receipts |
+
+The document receipts establish client results. They do not independently identify a worker process or prove Kubernetes placement. The dedicated Python worker exercise supplies its own physical execution evidence.
 
 ---
 

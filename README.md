@@ -14,17 +14,22 @@ An agent reviewing a report finds two conflicting figures. It asks another agent
 
 The Runtime records the delegated work, releases capacity while the parent waits and resumes the same execution under an authorized owner. The application chooses the model and interprets the answer. Determinism applies to identity, admission and state transitions. Model output can vary.
 
+> [!TIP]
+> Follow a [document through the Runtime](docs/architecture.md#follow-a-document), explore the [eleven Console views](docs/live-control-center.md#gallery) or check the [qualification results](docs/validation-and-evidence.md).
+
 ## Architecture
 
-[![Runtime architecture](assets/diagrams/platform.png)](assets/diagrams/platform.png)
+[![An SDK submits work over MCP. The controller selects a receiver, workers claim steps and the Console reads state and evidence through the Admin API.](assets/diagrams/platform.png)](assets/diagrams/platform.png)
 
-*Conceptual architecture · Runtime architecture*
+*Conceptual architecture · An SDK submits work over MCP. The controller selects a receiver, workers claim steps and the Console reads state and evidence through the Admin API.*
 
-A client submits a published graph. The Control Plane assigns an exact receiver. Workers execute eligible steps while the Runtime retains results, decisions and recovery evidence.
+Clients and hosted functions can use different languages. A published directed acyclic graph (DAG) defines dependencies. The Runtime can admit new child graphs within the parent’s limits, keep the results and deliver a continuation after a receiver change.
 
 [![.NET SDK](assets/badges/net-sdk1.svg)](docs/sdk-and-mcp.md#net) [![TypeScript SDK](assets/badges/typescript-sdk1.svg)](docs/sdk-and-mcp.md#typescript) [![Python SDK](assets/badges/python-sdk1.svg)](docs/sdk-and-mcp.md#python)
 
 ## Explore the platform
+
+![Execute, distribute and verify](assets/sections/platform.png)
 
 | Capability | What to look for |
 |---|---|
@@ -53,6 +58,10 @@ A client submits a published graph. The Control Plane assigns an exact receiver.
 
 ## Inside the Control Center
 
+![Observe, trace and inspect](assets/sections/console.png)
+
+These sanitized demonstration views show separate observations. Select an image to read the original resolution. Black masks conceal identifying details.
+
 [![Operational pulse](assets/screenshots/operational-pulse.webp)](assets/screenshots/operational-pulse.webp)
 
 *Pulse aligns measured activity, available slots and verified pending work. Gaps remain unobserved.*
@@ -61,7 +70,7 @@ A client submits a published graph. The Control Plane assigns an exact receiver.
 
 *Four completed executions form a three-level hierarchy. The event timeline still reports bounded coverage.*
 
-[![Live dag explorer](assets/screenshots/live-dag-explorer.webp)](assets/screenshots/live-dag-explorer.webp)
+[![DAG Explorer historical snapshot](assets/screenshots/live-dag-explorer.webp)](assets/screenshots/live-dag-explorer.webp)
 
 *DAG Explorer displays a historical snapshot with 51 steps. The selected completed step lists its dependencies.*
 
@@ -78,6 +87,6 @@ A client submits a published graph. The Control Plane assigns an exact receiver.
 
 ## Availability and demonstration
 
-The implementation is maintained in a private repository under its applicable license terms. This public presentation explains the platform. Access to implementation material, package distribution, and deployment use follow their separate arrangements.
+The implementation is private and remains subject to its applicable license terms. Access to source, package distribution and deployment are arranged separately.
 
 The package results describe local installations. For a technical demonstration of governed delegation, recovery or replay, contact [Marco Marano](https://github.com/mmarano2k14).

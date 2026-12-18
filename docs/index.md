@@ -2,11 +2,13 @@
 
 [Executive overview](../README.md) · [Architecture](architecture.md) · [Engineering evidence](validation-and-evidence.md) · [Live console](live-control-center.md)
 
-[![Runtime architecture](../assets/diagrams/platform.png)](../assets/diagrams/platform.png)
+[![An SDK submits work over MCP. The controller selects a receiver, workers claim steps and the Console reads state and evidence through the Admin API.](../assets/diagrams/platform.png)](../assets/diagrams/platform.png)
 
-*Conceptual architecture · Runtime architecture*
+*Conceptual architecture · An SDK submits work over MCP. The controller selects a receiver, workers claim steps and the Console reads state and evidence through the Admin API.*
 
 ## Choose a route
+
+[Execution and control](#execution-and-control) · [Integration and authority](#integration-and-authority) · [Operations and evidence](#operations-and-evidence)
 
 | Reader | Start here |
 |---|---|
@@ -14,6 +16,13 @@
 | Architect | [Control plane](distributed-control-plane.md) → [Pools](runtime-pools.md) → [Isolation](governance-and-tenant-isolation.md) |
 | Application engineer | [SDKs](sdk-and-mcp.md) → [Artifacts](artifacts-and-large-payloads.md) → [Review](human-in-the-loop.md) |
 | Operator | [Gallery](live-control-center.md#gallery) → [Recovery](resilience-and-recovery.md) → [Forensics](observability-and-forensics.md) |
+
+## Find a specific result
+
+- [Which SDKs exchanged files?](artifacts-and-large-payloads.md#local-process-pool)
+- [How did the parent resume after a crash?](agentic-orchestration.md#two-failures-around-a-wake)
+- [What did the 37 Docker scenarios cover?](validation-and-evidence.md#hosted-execution)
+- [Which view shows a historical DAG?](live-control-center.md#graph-and-step-inspection)
 
 ## Execution and control
 

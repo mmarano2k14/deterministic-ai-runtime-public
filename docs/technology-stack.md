@@ -6,21 +6,21 @@
 
 [![.NET + C#](../assets/badges/net-c0.svg)](#trace-a-call-across-the-stack)
 
-[![Runtime architecture](../assets/diagrams/platform.png)](../assets/diagrams/platform.png)
+[![Clients use MCP, receivers use HTTP or gRPC and operators use the React Console.](../assets/diagrams/stack.png)](../assets/diagrams/stack.png)
 
-*Conceptual architecture · Runtime architecture*
+*Conceptual architecture · Clients use MCP, receivers use HTTP or gRPC and operators use the React Console.*
 
 | Layer | Technologies and mechanisms |
 | --- | --- |
-| **Runtime and Control Plane** | C#, .NET, ASP.NET Core, dependency-driven DAG execution. |
-| **Distributed coordination** | Redis, Lua atomic transitions, claims, leases, reservations, and durable shared queues. |
-| **Persistence and evidence** | MongoDB, immutable publication material, invocation journals, snapshots, Ledger, lifecycle, and Forensics. |
-| **Runtime transport** | Local dispatch, HTTP, and gRPC. |
-| **Application integration** | MCP Streamable HTTP. Independent .NET, TypeScript/JavaScript, and Python SDKs. |
-| **Hosted functions** | Python, TypeScript, and .NET with supported pinned dependency bundles. |
-| **Infrastructure** | Real process hosts, Docker-based environments, Kubernetes, ProcessHostPool, and KubernetesPool. |
-| **Administration interface** | Next.js, React, TypeScript, SignalR, and authorized Admin REST reads. |
-| **Identity and authorization** | Generic Identity integration, JWT/access context, RBAC, durable tenant context, and server-owned scope mappings. |
+| **Engine** | C#, .NET, ASP.NET Core, dependency-driven DAG execution. |
+| **Hot state** | Redis, Lua atomic transitions, claims, leases, reservations, and durable shared queues. |
+| **History** | MongoDB, immutable publication material, invocation journals, snapshots, Ledger, lifecycle, and Forensics. |
+| **Routing** | Local dispatch, HTTP, and gRPC. |
+| **Clients** | MCP Streamable HTTP. Independent .NET, TypeScript and JavaScript, and Python SDKs. |
+| **Workers** | Python, TypeScript, and .NET with supported pinned dependency bundles. |
+| **Hosting** | Real process hosts, Docker-based environments, Kubernetes, process host pools and Pod-based pools. |
+| **Console** | Next.js, React, TypeScript, SignalR, and authorized Admin REST reads. |
+| **Access** | Generic Identity integration, JWT/access context, RBAC, durable tenant context, and server-owned scope mappings. |
 | **Validation** | Contract and integration tests, physical failure scenarios, installed-package checks, browser evidence, and replay verification. |
 
 Local inference and external model providers can participate through configured application or Runtime step integrations. Provider selection, semantic quality, and long-term knowledge remain application concerns.

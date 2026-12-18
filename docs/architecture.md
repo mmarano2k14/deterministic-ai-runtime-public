@@ -4,19 +4,19 @@
 
 **Who decides whether a proposed action can run?**
 
-[![Control Plane](../assets/badges/control-plane0.svg)](architecture.md)
+[![Control Plane](../assets/badges/control-plane0.svg)](#shared-orchestration-exact-execution)
 
-[![Runtime architecture](../assets/diagrams/platform.png)](../assets/diagrams/platform.png)
+[![An SDK submits work over MCP. The controller selects a receiver, workers claim steps and the Console reads state and evidence through the Admin API.](../assets/diagrams/platform.png)](../assets/diagrams/platform.png)
 
-*Conceptual architecture · Runtime architecture*
+*Conceptual architecture · An SDK submits work over MCP. The controller selects a receiver, workers claim steps and the Console reads state and evidence through the Admin API.*
 
-A document review service can change its model without changing the rules for admitting a reviewer, recording a decision or replacing a lost worker. Three boundaries make that possible.
+A document review service can change its model without changing the rules for admitting a reviewer, recording a decision or replacing a lost worker. The platform separates three responsibilities.
 
 ## Shared orchestration, exact execution
 
 The **Control Plane** manages shared submissions, admission, queueing, capacity reservations, Runtime selection, and configured reconciliation. Providers connect it to the chosen execution capacity over the supported local, HTTP, or gRPC paths.
 
-A **Runtime instance** executes the DAG. It evaluates dependencies, acquires claims, applies control gates and policies, invokes work, records transitions, and finalizes the execution. A hosted function is a worker invoked by that lifecycle. It does not become a trusted Runtime instance merely because it executes application code.
+A **Runtime instance** executes the DAG. It evaluates dependencies, acquires claims, applies control gates and policies, invokes work, records transitions, and finalizes the execution. A hosted worker invokes the published function. The receiver keeps control of graph transitions and terminal state.
 
 The **SDK** publishes, submits, controls, and observes. The **Admin API and Console** expose authorized operational information and supported administration actions. Neither a browser subscription nor an SDK watcher owns the execution.
 

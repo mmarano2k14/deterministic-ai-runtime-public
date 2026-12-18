@@ -4,11 +4,11 @@
 
 **How does an operator move from fleet activity to a single step?**
 
-[![Real-Time Console](../assets/badges/real-time-console0.svg)](live-control-center.md)
+[![Real-Time Console](../assets/badges/real-time-console0.svg)](#gallery)
 
-[![Read the source after a signal](../assets/diagrams/console.png)](../assets/diagrams/console.png)
+[![The Console receives a SignalR notification and requests current state from the authorized REST API.](../assets/diagrams/console.png)](../assets/diagrams/console.png)
 
-*Conceptual architecture · Read the source after a signal*
+*Conceptual architecture · The Console receives a SignalR notification and requests current state from the authorized REST API.*
 
 The **Next.js / React Administration Console** is the operational interface to the Runtime. It connects logical work with live observations, retained execution material, physical placement, and recovery evidence within the operator's authorized scope.
 
@@ -35,6 +35,8 @@ The hierarchy supports exact execution selection as child work is appended. Navi
 
 An active DAG can be available in Redis before a terminal snapshot is written to MongoDB. The Console can display the authorized graph while identifying missing relation or trace projections separately. A missing optional source and an access denial remain different outcomes.
 
+In a Kubernetes gRPC exercise, a waiting root and its pending child were visible in active graph state before either had a terminal snapshot. After completion, both had a retained snapshot. A different scope received neither identity nor step details. This is why the source and its observation time appear alongside progression.
+
 ## From a waiting agent to a recovery investigation
 
 For a dynamic mission, an operator can inspect the root and its descendants, examine available child results, identify a durable wait, and follow the later continuation. If a receiver fails, the same investigation can connect the logical work to its recorded failure and successor evidence.
@@ -52,6 +54,12 @@ Filter by status or pipeline, then resolve the root within the authorized pages.
 Scenario Runner and Matrix retain the selected case, attempt and corroborating results. Identity and Access separates directory views from runtime mappings. Protected physical operations require a current authorized scope, a verified target and a fresh check before execution. Review the resulting operation history independently of the preview.
 
 For live parent and child observation, the recorded configuration uses MongoDB change streams. Historical REST reads and a connected SignalR session can exist independently of that feed. See [Console validation](validation-and-evidence.md#console-and-applications).
+
+## Reading the evidence panel
+
+In the [recorded hierarchy](#run-hierarchy-and-evidence), the execution tree is complete while the event history has partial coverage. Tree completeness answers which executions belong to the run. Event coverage answers which sources contributed to this read. A zero count in the returned rows cannot establish that an incident never occurred.
+
+The [artifact view](artifacts-and-large-payloads.md#what-an-operator-can-see) has separate contract and fixture evidence. The gallery documents the screens captured during demonstration and qualification.
 
 ## Gallery
 
@@ -105,7 +113,7 @@ These are demonstration and qualification screens. Black masks remove identifier
 
 ### Graph and step inspection
 
-[![Live dag explorer](../assets/screenshots/live-dag-explorer.webp)](../assets/screenshots/live-dag-explorer.webp)
+[![DAG Explorer historical snapshot](../assets/screenshots/live-dag-explorer.webp)](../assets/screenshots/live-dag-explorer.webp)
 
 *DAG Explorer displays a historical snapshot with 51 steps. The selected completed step lists its dependencies.*
 

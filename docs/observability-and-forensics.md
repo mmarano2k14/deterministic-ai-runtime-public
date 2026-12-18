@@ -6,9 +6,9 @@
 
 [![Durable Trace](../assets/badges/durable-trace0.svg)](#evidence-has-several-complementary-views)
 
-[![Audit a retained execution](../assets/diagrams/replay.png)](../assets/diagrams/replay.png)
+[![Correlate the failed member, ownership decision and resumed step before checking the final result.](../assets/diagrams/forensics.png)](../assets/diagrams/forensics.png)
 
-*Conceptual architecture · Audit a retained execution*
+*Conceptual architecture · Correlate the failed member, ownership decision and resumed step before checking the final result.*
 
 A shared request can pass through several physical receivers. Start from the durable execution, follow its parent and child relations, then identify the receiver incarnation that held authority at each transition.
 
@@ -32,6 +32,12 @@ Public replay remains addressed to the published root. Descendants can be inspec
 - Read Recovery Forensics for the affected inventory, successor and final outcome. Check the retained snapshot and replay result independently.
 
 A chart samples activity. An event stream can prompt a fresh read. Neither grants ownership. A timestamp sort across sources is useful for investigation, but causal links and receipts establish which transition consumed which result.
+
+## Follow one incident without mixing tenants
+
+A recovery investigation can start through an authorized MCP read or the Console. Select the failed receiver and the affected tenant. Compare the in-flight and local queue inventories with the replacement’s receipts, then check that unaffected tenant work stayed outside the transfer. The process-host recovery exercise included this check.
+
+The historical DAG and a current registry entry can refer to different physical owners. Keep their observation times attached when presenting the sequence to an operator.
 
 ## Verify an export
 

@@ -6,9 +6,9 @@
 
 [![Agent workflows](../assets/badges/agent-workflows0.svg)](#interactive-ai-agent-with-human-review)
 
-[![Investigate an incident](../assets/diagrams/application.png)](../assets/diagrams/application.png)
+[![A model proposes an experiment. A policy check and human approval precede the child tool call and verification.](../assets/diagrams/application.png)](../assets/diagrams/application.png)
 
-*Illustrative execution flow · Investigate an incident*
+*Illustrative execution flow · A model proposes an experiment. A policy check and human approval precede the child tool call and verification.*
 
 ## Interactive AI agent with human review
 

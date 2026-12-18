@@ -6,9 +6,9 @@
 
 [![Simultaneous pools](../assets/badges/simultaneous-pools0.svg)](#processhostpool)
 
-[![Simultaneous placement](../assets/diagrams/pools.png)](../assets/diagrams/pools.png)
+[![One controller selects exact members in two active pools. Each illustrated host or Pod contains two independent runtimes.](../assets/diagrams/pools.png)](../assets/diagrams/pools.png)
 
-*Conceptual architecture · Simultaneous placement*
+*Conceptual architecture · One controller selects exact members in two active pools. Each illustrated host or Pod contains two independent runtimes.*
 
 The Runtime separates the execution contract from the physical hosting model. The same logical work can be managed through local instances, real processes, or Kubernetes-hosted capacity using the corresponding configured providers.
 
@@ -52,6 +52,17 @@ One Control Plane can operate ProcessHostPool and KubernetesPool concurrently in
 Shared admission and durable queueing manage pressure when capacity is unavailable. Registry, reservations, configured bounds, and provider-backed scale-out determine how capacity becomes available. A fulfilled scale-out request returns the original shared work to the native dispatch path.
 
 ## Capacity in context
+
+The following workloads used two cycles each. A parent boundary was a host process or a Pod. Each boundary contained five runtimes. Each run had 50 logical steps.
+
+| Profile | Boundaries × runtimes · DAGs per scenario |
+|---|---|
+| Process hosts over gRPC | 7 × 5 · 1,400 |
+| Process hosts over HTTP | 3 × 5 · 150 |
+| Kubernetes over gRPC | 5 × 5 · 250 |
+| Kubernetes over HTTP | 3 × 5 · 150 |
+
+These profiles used different submission counts. Their totals cannot rank transport speed.
 
 A recorded gRPC process pool used seven parent hosts with five runtimes each. Twenty rounds over 35 slots yielded 700 DAGs per cycle. A worker slot, a runtime instance and a physical host are different units. See the [two separate failure profiles](validation-and-evidence.md#warm-capacity) for the workload and recovery counts.
 

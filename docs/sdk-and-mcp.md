@@ -4,15 +4,19 @@
 
 **How does a client reconnect after losing a submission response?**
 
-[![MCP Streamable HTTP](../assets/badges/mcp-streamable-http0.svg)](#net)
+[![MCP Streamable HTTP](../assets/badges/mcp-streamable-http0.svg)](#publication-control-and-observation)
 
-[![Client and worker choice](../assets/diagrams/languages.png)](../assets/diagrams/languages.png)
+[![Each of three SDK languages can submit pinned work to any of three hosted worker languages.](../assets/diagrams/languages.png)](../assets/diagrams/languages.png)
 
-*Conceptual architecture · Client and worker choice*
+*Conceptual architecture · Each of three SDK languages can submit pinned work to any of three hosted worker languages.*
 
 [![.NET SDK](../assets/badges/net-sdk1.svg)](sdk-and-mcp.md#net) [![TypeScript SDK](../assets/badges/typescript-sdk1.svg)](sdk-and-mcp.md#typescript) [![Python SDK](../assets/badges/python-sdk1.svg)](sdk-and-mcp.md#python)
 
-Inbound MCP over Streamable HTTP exposes authenticated publication, control and observation. Outbound MCP is a different conversation. A step invokes a tool and must reconcile the effect if the response is uncertain.
+Inbound Model Context Protocol (MCP) over Streamable HTTP exposes authenticated publication, control and observation. Outbound MCP is a different conversation. A step invokes a tool and must reconcile the effect if the response is uncertain.
+
+## From definition to admission
+
+The three SDKs are independent client packages. The application builds a typed graph with versioned functions, declares dependencies and validates static child definitions. The server compiles the publication, resolves the function bindings and checks the caller’s authority. Submission refers to the immutable publication. The admission receipt lets another process resume observation by the original key.
 
 ## .NET
 
@@ -51,7 +55,15 @@ Nine protocol operations are eligible for bounded automatic safe-read retries. T
 
 ## Across the three clients
 
-The retained standard clients share typed publication, submission, Watch, result reads, pause, resume, cancel, versioned input, tree reads and root replay checks. Their packaging and interface shapes differ. In the governed profiles, all three reconciled child intent against the native identity and pinned definition. The later journal inspection path is a separate diagnostic capability. A prepared invocation, a lease, a retained result and an applied continuation each answer a different question.
+| Operation | Recorded client scope |
+|---|---|
+| Typed publication, submission, Watch and result | .NET, TypeScript and Python standard clients |
+| Pause, resume, cancel and versioned input | Shared control contracts in all three. Each client also completed the separate live approval exercise. |
+| Tree, child intent and admission reads | All three on a host with governed delegation enabled |
+| Readiness and audit replay | All three address an authorized published root |
+| Artifact upload and download | All three in the [local transfer ring](artifacts-and-large-payloads.md#local-process-pool) |
+
+The shared contract describes available calls. Each recorded exercise has its own client, worker and host scope. In the governed profiles, all three reconciled child intent against the native identity and pinned definition. Journal inspection is a separate diagnostic capability. A prepared invocation, a lease, a retained result and an applied continuation each answer a different question.
 
 ## A client loses its connection
 
