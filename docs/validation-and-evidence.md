@@ -1,0 +1,97 @@
+# Validation and evidence
+
+[Guide index](index.md) · [Executive overview](../README.md) · [Architecture](architecture.md) · [Engineering evidence](validation-and-evidence.md) · [Live console](live-control-center.md)
+
+**Which scenarios ran, on which topology, and what did they measure?**
+
+[![Recorded scenarios](../assets/badges/recorded-scenarios0.svg)](validation-and-evidence.md)
+
+[![A new owner for the same work](../assets/diagrams/recovery.png)](../assets/diagrams/recovery.png)
+
+*Illustrative execution flow · A new owner for the same work*
+
+[![36/36 adversarial](../assets/badges/36-36-adversarial2.svg)](validation-and-evidence.md#native-adversarial-recovery-matrix) [![28/28 dynamic](../assets/badges/28-28-dynamic2.svg)](validation-and-evidence.md#governed-delegation) [![37/37 Docker SDK](../assets/badges/37-37-docker-sdk2.svg)](validation-and-evidence.md#hosted-execution)
+
+Each result belongs to a recorded local scenario. The units vary from test cases to complete executions. A replay proof checks retained state. Ownership checks cover recorded transitions. Neither measures every instant of ownership or predicts service availability.
+
+## Native adversarial recovery matrix
+
+Each profile ran a baseline, early loss, child invocation, continuation consumption, failures at depths two and three, and three seeded orderings.
+
+| Runtime Pool | HTTP | gRPC |
+| --- | ---: | ---: |
+| ProcessHostPool | 9 / 9 | 9 / 9 |
+| KubernetesPool | 9 / 9 | 9 / 9 |
+
+Across **36/36** rows, the campaign recorded 3,888 recursive child executions in addition to the parent runs.
+
+| Measurement | Recorded result |
+| --- | ---: |
+| Execution cycles | 72 |
+| Completed parent runs | 1,296 / 1,296 |
+| Parent logical steps | 66,096 |
+| Recursive child logical steps | 196,992 |
+| Missing or unexpected duplicate child logical steps | 0 |
+| Ownership-transition violations | 0 |
+| Parent replay proofs | 1,296 / 1,296 |
+| Recovered shared runs | 288 |
+| Process-kill identity-continuity proofs | 72 / 72 |
+
+The campaign verifies the selected schedules and logical-step accounting. It does not enumerate every possible concurrency interleaving or prove universal external-effect uniqueness.
+
+## Governed delegation
+
+**28/28 cells** count fourteen families once per pool model. Each pool contributed fourteen successful cells. HTTP and gRPC were exercised within the profiles. Counting each transport again would double the denominator.
+
+| Group | Check families |
+|---|---|
+| Expansion | Result-driven fan-out and join, recursive children, budget exhaustion |
+| Admission | Lost acknowledgement, concurrent duplicate intent, finalization race |
+| Interruption | Crash before dispatch, after dispatch, after child completion |
+| Control | Recursive cancellation, authorization revocation |
+| Integrity | Dynamic replay, uncertain tool effect, worker version mismatch |
+
+Receiver-loss scenarios on both sides of wake delivery retained the child result and original parent. Separate simultaneous-pool runs tested selective cancellation and preservation of unrelated work.
+
+## Warm capacity
+
+The gRPC ProcessHostPool exercised **35 reusable slots** across two cycles per scenario. Automatic parent failure and an external parent kill were separate runs. Each recorded 1,400 DAGs, 70,000 logical steps and twelve exact recoveries.
+
+The historical P35 process stress profile recorded 35/35 cases per transport on HTTP and gRPC. Each transport exercised 105 tenants, 315 executions of 50 steps, 70 process kills and 210 recoveries. The number 35 has a different meaning in these two campaigns.
+
+A separate saturated restart test interrupted one Docker Control Plane with nine active executions per pool over gRPC. The test recorded eighteen original completions with unchanged owners. This is a single-controller restart observation. It does not establish active-active failover.
+
+## Hosted execution
+
+**37/37 Docker scenarios** used ProcessHostPool. They covered the nine client and worker pairings, pinning and dependencies, policy families, nested children, effect evidence, cancellation, recovery and result acceptance. Container isolation and image checks covered selected cases only.
+
+| Separate Kubernetes case | Recorded outcome |
+|---|---|
+| HTTP routing | Three instances, three routed commands and an accepted deletion request |
+| Hierarchical recovery | Two runtime losses and two Pod losses, eight recovered shared runs, eight ownership transitions with zero violations, 54/54 parent replay proofs and warm reuse |
+| External Python client | Completed Python function with verified marker in a trusted process, one ready Pod and one Service |
+
+## Installed clients
+
+These offline installation tests cover one retained standard package set. SHA-256 prefixes identify the tested archives. Later artifact-specific suites have their own scope.
+
+| Local package | Tests and digest prefix |
+|---|---|
+| .NET SDK 1.0.0 | 75 · `2a4cc40517d89a` |
+| .NET Contracts 1.0.0 | 19 · `4bc7cca1bf6766` |
+| TypeScript 0.0.0-dev | 45 · `398156a0a1fe82` |
+| Python 0.0.0.dev0 | 57 · `45f9b19a7798c7` |
+
+## Console and applications
+
+The recorded Console build passed production compilation, type checks, 288 targeted tests, a distinct nine-test Operations suite and eight Console checks. Browser journeys covered the operational interface. The later artifact explorer and initial payload projections have a separate contract and fixture scope.
+
+The documentary application’s 41 focused tests used controlled responses and a simulated clock for receipt continuity and shared observation deadlines. The interactive three-language demonstrations used real Runtime execution and human input.
+
+See [artifact evidence](artifacts-and-large-payloads.md) for separate cross-language transfers, terminal readbacks, document DAGs and the bounded restart after result acceptance.
+
+---
+
+Related reading · [Crash recovery](resilience-and-recovery.md) · [Artifacts and large payloads](artifacts-and-large-payloads.md)
+
+← [Application patterns](application-patterns.md) · [All guides](index.md) · [Technology stack](technology-stack.md) →
