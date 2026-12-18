@@ -123,6 +123,20 @@ The documentary application’s 41 focused tests used controlled responses and a
 
 The document receipts establish client results. They do not independently identify a worker process or prove Kubernetes placement. The dedicated Python worker exercise supplies its own physical execution evidence.
 
+## Application mandates
+
+The operator reported the following checks from an isolated Docker exercise with synthetic direct-root artifact work. Several checks observe the same execution at different points. The dispatch counts describe Python invocations. The 15 DAG steps include the final publication step.
+
+| Check | Recorded observation |
+|---|---|
+| Client disconnect | Scope checks rejected unauthorized work. The private context renewed after the caller left. All 15 steps completed with 14 dispatches. |
+| Slow invocation | At least two renewals preserved the original assignment, dispatch and retained result. |
+| Scheduled takeover | A fresh authorization and an audited ownership transfer preserved the original result across 14 dispatches and 15 completed steps. |
+| Wake readback | The receiver verified the exact wake receipt and reserved the 12 existing call sites before dispatch 13. |
+| Cold recovery | The original access session and cached execution state were both absent at interruption. Recovery applied the first accepted result and completed 15 steps with 14 dispatches. |
+
+See [mandate duration and policy precedence](governance-and-tenant-isolation.md#application-mandates-for-long-running-workflows) and [recovery decisions](resilience-and-recovery.md#slow-or-abandoned).
+
 ---
 
 Related reading · [Crash recovery](resilience-and-recovery.md) · [Artifacts and large payloads](artifacts-and-large-payloads.md)

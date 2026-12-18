@@ -57,6 +57,12 @@ A single controller can reconcile its retained queue and reattach to active rece
 
 Elapsed time alone cannot establish loss. Check active leases, receiver membership, recorded progress and continuing authorization. A recovery decision needs evidence that the old owner can no longer act, plus authority for the successor. Competing recoverers cannot both commit the same transfer. Work for unaffected tenants stays outside the failed inventory.
 
+Consider a slow document analysis after the client disconnects. Under a [local application mandate](governance-and-tenant-isolation.md#application-mandates-for-long-running-workflows), the next action depends on the evidence available.
+
+- **Renew active work.** A live assignment and valid authority allow renewal while the original call continues. A quiet interval alone gives no reason to dispatch again.
+- **Continue scheduled work.** Check the committed wake receipt and the previously reserved calls. A replacement needs evidence of the prior owner’s loss and the applicable authorization. A wake already committed can be consumed without scheduling it again.
+- **Recover from retained state.** If the original access context and cached execution state are gone, verify the snapshot, original admission, ownership history and fresh recovery authorization. Apply the accepted result before advancing. Conflicting evidence stops recovery for review.
+
 A separate [loopback result recovery](artifacts-and-large-payloads.md#after-result-acceptance) interrupted the gap between accepting a worker result and applying it. [Replay](persistence-replay-and-audit.md) checks the retained history after convergence.
 
 ---

@@ -53,6 +53,25 @@ A separate delegation policy denied a proposed child. The decision remained visi
 
 An unavailable resource, an authorization refusal and missing evidence lead to different operator responses. None authorizes an automatic retry of a mutation.
 
+### Application mandates for long-running workflows
+
+A document processor submits an artifact directly to a root DAG and then disconnects. In the qualified local ProcessHostPool profile, the caller must authenticate and pass the required role-based access checks through initial dispatch and creation of the execution. The local mandate provider binds that admission to one application, tenant and generation of the mandate.
+
+The **client** authenticates each new SDK request, including a later result read. The **mandate** defines how long the application may continue the admitted work. The **Runtime** renews its own private execution context while the binding and authority remain valid. The caller can leave during processing without lending its credentials to a worker.
+
+| Operator action | Standing | TimeBound |
+|---|---|---|
+| Set duration | No fixed end | Explicit UTC end |
+| Suspend and resume | Block further protected work, then restore eligibility | Same, within the original term |
+| Expire or renew | No scheduled expiry | Extend explicitly while active and unexpired |
+| Revoke | Ends this grant | Ends this grant even before its deadline |
+
+A technical renewal cannot extend the mandate. At the next protected check, suspension, expiry, revocation or loss of authority blocks progress. Resuming a mandate restores eligibility without starting, requeuing or replaying the DAG. A replacement grant cannot inherit an old admission.
+
+**Which policy applies?** A global policy covers eligible applications in the configured project, namespace, control plane and process pool. A specific application and tenant policy takes precedence in every state. If suspended, expired or revoked, it blocks fallback to the global policy. Sharing the policy keeps tenant identities, data and execution permissions separate.
+
+Loss of the private context requires [recovery evidence and fresh authority](resilience-and-recovery.md#slow-or-abandoned). These [isolated checks](validation-and-evidence.md#application-mandates) cover direct-root artifact workflows with eligible application identities. Inline jobs and other SDK paths retain their own authorization rules.
+
 ---
 
 Related reading · [Human review](human-in-the-loop.md) · [Observability and forensics](observability-and-forensics.md)

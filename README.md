@@ -4,6 +4,10 @@
 
 **Durable execution infrastructure for governed autonomous agents and distributed AI workflows.**
 
+[![Native adversarial recovery matrix · 36 scenarios · 72 cycles. Parent and child executions 5,184. Logical steps 263,088. Shared runs recovered 288. Ownership-transition violations 0. Parent replay proofs 1,296 / 1,296.](assets/sections/native-recovery.png)](docs/validation-and-evidence.md#native-adversarial-recovery-matrix)
+
+*One recorded campaign across process and Kubernetes pools over HTTP and gRPC. Ownership checks cover observed transitions. Replay proofs cover parent runs only.*
+
 [![.NET + C#](assets/badges/net-c0.svg)](docs/technology-stack.md) [![Redis + Lua](assets/badges/redis-lua0.svg)](docs/distributed-control-plane.md) [![MongoDB](assets/badges/mongodb0.svg)](docs/persistence-replay-and-audit.md) [![Docker](assets/badges/docker0.svg)](docs/hosted-multilanguage-execution.md) [![Kubernetes](assets/badges/kubernetes0.svg)](docs/runtime-pools.md) [![HTTP + gRPC](assets/badges/http-grpc0.svg)](docs/distributed-control-plane.md)
 
 [![Deterministic DAG](assets/badges/deterministic-dag1.svg)](docs/deterministic-execution.md) [![Dynamic Child DAG](assets/badges/dynamic-child-dag1.svg)](docs/agentic-orchestration.md) [![Durable Execution](assets/badges/durable-execution1.svg)](docs/architecture.md) [![Multi-Tenant RBAC](assets/badges/multi-tenant-rbac1.svg)](docs/governance-and-tenant-isolation.md) [![Crash Recovery](assets/badges/crash-recovery1.svg)](docs/resilience-and-recovery.md) [![Replay & Audit](assets/badges/replay-audit1.svg)](docs/persistence-replay-and-audit.md) [![Large Artifacts](assets/badges/large-artifacts1.svg)](docs/artifacts-and-large-payloads.md) [![Real-Time Console](assets/badges/real-time-console1.svg)](docs/live-control-center.md)
@@ -90,3 +94,9 @@ These sanitized demonstration views show separate observations. Select an image 
 The implementation is private and remains subject to its applicable license terms. Access to source, package distribution and deployment are arranged separately.
 
 The package results describe local installations. For a technical demonstration of governed delegation, recovery or replay, contact [Marco Marano](https://github.com/mmarano2k14).
+
+<details><summary>Technology marks</summary>
+
+The badges identify technologies used in the documented profiles. The marks belong to their respective owners. Redis is a registered trademark of Redis Ltd. Any rights therein are reserved to Redis Ltd. Kubernetes is a registered trademark of The Linux Foundation. The .NET logo is copyright of the .NET authors. Python and its logo are trademarks of the Python Software Foundation. The Redis, Kubernetes, TypeScript and Python badges use artwork from Simple Icons 13.21.0. No endorsement is implied.
+
+</details>

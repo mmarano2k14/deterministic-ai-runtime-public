@@ -18,17 +18,84 @@ Inbound Model Context Protocol (MCP) over Streamable HTTP exposes authenticated 
 
 The three SDKs are independent client packages. The application builds a typed graph with versioned functions, declares dependencies and validates static child definitions. The server compiles the publication, resolves the function bindings and checks the caller’s authority. Submission refers to the immutable publication. The admission receipt lets another process resume observation by the original key.
 
+### Check an existing execution
+
+Each example takes an authenticated client with read access and the original submission response containing an execution ID. If you only have a queue acknowledgement, reconcile admission first. Use the snippets inside asynchronous functions. Each function receives the client and receipt described below.
+
+Each snippet observes once. A terminal result can describe success, failure or cancellation. Inspect its status before using any output. A nonterminal observation leaves the result as `null` or `None`. Keep the receipt and check again later. Ending observation leaves the work running or waiting. Cancelling the workflow requires a separate authorized command.
+
 ## .NET
 
 The .NET client (`Multiplexed.AI.Sdk`) exposes typed contracts through a base interface and additional capability interfaces. A service can validate a static definition with nested children before sending it to the authoritative compiler.
+
+<details><summary>Read a terminal result with the .NET client</summary>
+
+Use `IAiSdkClient client` and `AiSdkExecutionSubmissionResponse receipt`. Import the SDK execution contracts and alias `AiSdkExecutionStatus` as `Status`.
+
+```csharp
+var id = receipt.ExecutionId;
+var state = await client
+    .ObserveExecutionAsync(id);
+
+var result = state.Status is
+    Status.Completed or Status.Failed
+    or Status.Cancelled
+    ? await client
+        .GetExecutionResultAsync(id)
+    : null;
+```
+
+</details>
 
 ## TypeScript
 
 The TypeScript package (`@multiplexed/ai-sdk`) also serves JavaScript consumers. A Node application can retain a submission key and Watch cursor, reconnect from another process and check the terminal result separately.
 
+<details><summary>Read a terminal result with the TypeScript client</summary>
+
+Use `client: AiSdkClientInterface` and `receipt: AiSdkExecutionSubmissionResponse` from the TypeScript SDK.
+
+```typescript
+const id = receipt.executionId;
+const { status } = await client
+  .observeExecution(id);
+
+const terminal = [
+  "Completed", "Failed", "Cancelled"
+];
+const done = terminal.includes(status);
+const result = done
+  ? await client
+      .getExecutionResult(id)
+  : null;
+```
+
+</details>
+
 ## Python
 
 The Python SDK (`multiplexed-ai-sdk`) drives the documentary research example. A new observer can follow the original receipt, inspect descendants and submit an authorized decision for the current wait.
+
+<details><summary>Read a terminal result with the Python client</summary>
+
+Use `client: AiSdkClient` and `receipt: AiSdkExecutionSubmissionResponse` from `multiplexed_ai_sdk`. Import `AiSdkExecutionStatus` as `Status`.
+
+```python
+eid = receipt.execution_id
+observe = client.observe_execution
+read = client.get_execution_result
+state = await observe(eid)
+
+result = None
+if state.status in (
+    Status.COMPLETED,
+    Status.FAILED,
+    Status.CANCELLED,
+):
+    result = await read(eid)
+```
+
+</details>
 
 ## Publication, control, and observation
 
