@@ -6,9 +6,11 @@
 
 [![Control Plane](../assets/badges/control-plane0.svg)](#shared-orchestration-exact-execution)
 
-[![An SDK submits work over MCP. The controller selects a receiver, workers claim steps and the Console reads state and evidence through the Admin API.](../assets/diagrams/platform.png)](../assets/diagrams/platform.png)
+[![The controller reserves a receiver. The receiver schedules steps and sends function calls to a worker. A separate API serves the Console.](../assets/diagrams/platform.png)](../assets/diagrams/platform.png)
 
-*Conceptual architecture · An SDK submits work over MCP. The controller selects a receiver, workers claim steps and the Console reads state and evidence through the Admin API.*
+*Follow the cyan arrows from submission to execution. The green arrow shows how an operator sees the result through an authorized read.*
+
+**Who can move the graph forward?** A client can disconnect and the Console can refresh while the same execution continues. Only a current owner acting within its assignment can commit the next transition. [Trace the reservation](distributed-control-plane.md#from-queue-to-claim).
 
 A document review service can change its model without changing the rules for admitting a reviewer, recording a decision or replacing a lost worker. The platform separates three responsibilities.
 
@@ -45,4 +47,4 @@ The [cross-client transfer and DAG records](artifacts-and-large-payloads.md) tes
 
 Related reading · [Distributed control plane](distributed-control-plane.md) · [Persistence and replay](persistence-replay-and-audit.md)
 
-[All guides](index.md) · [Deterministic execution](deterministic-execution.md) →
+← [Executive overview](../README.md) · [All guides](index.md) · [Deterministic execution](deterministic-execution.md) →

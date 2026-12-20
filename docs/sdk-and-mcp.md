@@ -6,9 +6,11 @@
 
 [![MCP Streamable HTTP](../assets/badges/mcp-streamable-http0.svg)](#publication-control-and-observation)
 
-[![Each of three SDK languages can submit pinned work to any of three hosted worker languages.](../assets/diagrams/languages.png)](../assets/diagrams/languages.png)
+[![All nine combinations of .NET, TypeScript and Python clients and workers were exercised within the Docker ProcessHostPool suite.](../assets/diagrams/languages.png)](../assets/diagrams/languages.png)
 
-*Conceptual architecture · Each of three SDK languages can submit pinned work to any of three hosted worker languages.*
+*Pick the caller by row and the hosted function by column. The nine pairs are part of the [37 Docker scenarios](validation-and-evidence.md#hosted-execution).*
+
+**Lost the response?** Start with the [original submission key](#a-client-loses-its-connection). Once you have an execution receipt, read status and then the terminal result in [.NET](#net), [TypeScript](#typescript) or [Python](#python). A client can observe work written in any of the tested worker languages.
 
 [![.NET SDK](../assets/badges/net-sdk1.svg)](sdk-and-mcp.md#net) [![TypeScript SDK](../assets/badges/typescript-sdk1.svg)](sdk-and-mcp.md#typescript) [![Python SDK](../assets/badges/python-sdk1.svg)](sdk-and-mcp.md#python)
 
@@ -137,9 +139,14 @@ The shared contract describes available calls. Each recorded exercise has its ow
 ```text
 publish(validated_definition)
 prepare(immutable_inputs)
-submit_once(publication, prepared_inputs, key)
-on_lost_response: reconcile_original_admission(key)
-watch_authorized_execution(receipt, cursor)
+submit_once(
+    publication, prepared_inputs, key
+)
+on_lost_response:
+    reconcile_original_admission(key)
+watch_authorized_execution(
+    receipt, cursor
+)
 read_result_and_provenance(receipt)
 ```
 

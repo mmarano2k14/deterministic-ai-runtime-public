@@ -6,9 +6,11 @@
 
 [![Large Artifacts](../assets/badges/large-artifacts0.svg)](#from-upload-to-output)
 
-[![Binary content goes to storage. A prepared reference travels through MCP to a worker that returns an authorized output reference.](../assets/diagrams/artifacts.png)](../assets/diagrams/artifacts.png)
+[![The provider stores verified bytes. A prepared reference enters the DAG and the output requires a separate authorized download.](../assets/diagrams/artifacts.png)](../assets/diagrams/artifacts.png)
 
-*Illustrative execution flow · Binary content goes to storage. A prepared reference travels through MCP to a worker that returns an authorized output reference.*
+*Follow the reference from verified upload to submission. MCP carries the command. Submitting the reference does not implicitly transfer the file bytes.*
+
+**Can the caller open the output?** In the [cross-tenant checks](#dedicated-host-results), four denied downloads left the destination unchanged. Compare the authorization decision with the digest checks on successful reads.
 
 A document can be much larger than the command that schedules its analysis. The Runtime can carry a small immutable reference through admission and fetch the bytes only for an authorized consumer. Compaction of a retained inline value solves a separate storage problem.
 

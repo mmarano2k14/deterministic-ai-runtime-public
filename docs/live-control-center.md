@@ -6,9 +6,11 @@
 
 [![Real-Time Console](../assets/badges/real-time-console0.svg)](#gallery)
 
-[![The Console receives a SignalR notification and requests current state from the authorized REST API.](../assets/diagrams/console.png)](../assets/diagrams/console.png)
+[![A completed run has four visible executions and three child DAGs. Its evidence trail reports partial coverage.](../assets/diagrams/console.png)](../assets/diagrams/console.png)
 
-*Conceptual architecture · The Console receives a SignalR notification and requests current state from the authorized REST API.*
+*The tree accounts for every visible execution. The event list has narrower coverage. Open the [full observation](../assets/screenshots/recursive-run-evidence.webp) to compare both labels.*
+
+[Start with the gallery](#gallery) for a visual tour, or [follow a run](#follow-a-run) to check whether its graph is active or historical.
 
 The **Next.js / React Administration Console** is the operational interface to the Runtime. It connects logical work with live observations, retained execution material, physical placement, and recovery evidence within the operator's authorized scope.
 
@@ -65,23 +67,31 @@ The [artifact view](artifacts-and-large-payloads.md#what-an-operator-can-see) ha
 
 [Topology](#infrastructure-and-membership) · [Pulse](#capacity-and-activity) · [Operations](#shared-work-and-recovery) · [Runs](#run-hierarchy-and-evidence) · [DAG](#graph-and-step-inspection)
 
-These are demonstration and qualification screens. Black masks remove identifiers. Select any image for its original resolution. The screens represent separate observations.
+These eleven demonstration and qualification views are independent observations. Select any image to inspect its identifiers at full resolution. Match the run and execution before comparing records.
 
 ### Infrastructure and membership
+
+#### Which runtimes share a Pod?
 
 [![Runtime infrastructure topology](../assets/screenshots/runtime-infrastructure-topology.webp)](../assets/screenshots/runtime-infrastructure-topology.webp)
 
 *Topology connects one Pod to three registered runtimes. Readiness describes the last observation.*
 
+#### How recent is each registration?
+
 [![Runtime registry instances](../assets/screenshots/runtime-registry-instances.webp)](../assets/screenshots/runtime-registry-instances.webp)
 
-*The registry groups members by physical boundary and shows freshness per instance.*
+*Compare freshness by instance within each physical group. A registration can outlast a heartbeat.*
 
 ### Capacity and activity
+
+#### Which slots belong to this pool?
 
 [![Live pool capacity](../assets/screenshots/live-pool-capacity.webp)](../assets/screenshots/live-pool-capacity.webp)
 
 *Pool cards separate ready members, free slots and running work. The third card groups unassigned capacity.*
+
+#### Does pending work coincide with available slots?
 
 [![Operational pulse](../assets/screenshots/operational-pulse.webp)](../assets/screenshots/operational-pulse.webp)
 
@@ -89,9 +99,13 @@ These are demonstration and qualification screens. Black masks remove identifier
 
 ### Shared work and recovery
 
+#### Has dispatch been observed?
+
 [![Shared runs global operations](../assets/screenshots/shared-runs-global-operations.webp)](../assets/screenshots/shared-runs-global-operations.webp)
 
 *Global Operations shows shared queue observations and sampled dispatch records. Dispatch alone cannot confirm a DAG result.*
+
+#### How many records describe recovery?
 
 [![Runtime recovery evidence](../assets/screenshots/runtime-recovery-evidence.webp)](../assets/screenshots/runtime-recovery-evidence.webp)
 
@@ -99,13 +113,19 @@ These are demonstration and qualification screens. Black masks remove identifier
 
 ### Run hierarchy and evidence
 
+#### Which run needs attention first?
+
 [![Runs executions progress](../assets/screenshots/runs-executions-progress.webp)](../assets/screenshots/runs-executions-progress.webp)
 
-*Runs & Executions compares completion, progress, depth and source context across a loaded page.*
+*Runs & Executions compares completion, progress, depth and source context across a loaded page. The page covers only the returned rows.*
+
+#### Did every visible descendant finish?
 
 [![Recursive run evidence](../assets/screenshots/recursive-run-evidence.webp)](../assets/screenshots/recursive-run-evidence.webp)
 
 *Four completed executions form a three-level hierarchy. The event timeline still reports bounded coverage.*
+
+#### Which sources support this decision?
 
 [![Decision ledger durable trace](../assets/screenshots/decision-ledger-durable-trace.webp)](../assets/screenshots/decision-ledger-durable-trace.webp)
 
@@ -113,13 +133,17 @@ These are demonstration and qualification screens. Black masks remove identifier
 
 ### Graph and step inspection
 
+#### Is this the active graph or a snapshot?
+
 [![DAG Explorer historical snapshot](../assets/screenshots/live-dag-explorer.webp)](../assets/screenshots/live-dag-explorer.webp)
 
 *DAG Explorer displays a historical snapshot with 51 steps. The selected completed step lists its dependencies.*
 
+#### Is the result still stored inline?
+
 [![Step result retention inspector](../assets/screenshots/step-result-retention-inspector.webp)](../assets/screenshots/step-result-retention-inspector.webp)
 
-*The selected step retains a synthetic inline result. Eviction and compaction are both marked No.*
+*The selected step retains a synthetic inline result. Eviction and compaction are both marked No for this step. Other steps can retain only a reference.*
 
 ---
 

@@ -6,9 +6,11 @@
 
 [![HTTP + gRPC](../assets/badges/http-grpc0.svg)](#from-queue-to-claim)
 
-[![The queue pump retains work when capacity is unavailable and reserves an eligible receiver when a slot opens.](../assets/diagrams/dispatch.png)](../assets/diagrams/dispatch.png)
+[![A single shared run stays queued until a reservation selects receiver B.](../assets/diagrams/dispatch.png)](../assets/diagrams/dispatch.png)
 
-*Illustrative execution flow · The queue pump retains work when capacity is unavailable and reserves an eligible receiver when a slot opens.*
+*The two rows show the same request at different times. The full receiver gets no dispatch. When a slot opens, the controller reserves a specific destination.*
+
+**A slot just appeared in the Console.** Check the assignment, tenant and reservation before inferring a delay. The [capacity view](live-control-center.md#capacity-and-activity) can include slots outside the request’s allowed pool.
 
 Consider a burst of requests when all receivers are occupied. QueueFirst admission gives the caller a durable SharedRun identity before a worker becomes available. The Shared Runtime Controller can track that work while capacity changes.
 

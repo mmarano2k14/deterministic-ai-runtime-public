@@ -6,9 +6,11 @@
 
 [![Deterministic DAG](../assets/badges/deterministic-dag0.svg)](#from-definition-to-result)
 
-[![Text extraction and metadata checks can run in parallel. Both must finish before the result commits.](../assets/diagrams/dag.png)](../assets/diagrams/dag.png)
+[![Reading the table and the notes can overlap. Comparison depends on both results.](../assets/diagrams/dag.png)](../assets/diagrams/dag.png)
 
-*Illustrative execution flow · Text extraction and metadata checks can run in parallel. Both must finish before the result commits.*
+*The notes may finish first. The comparison becomes eligible only when the table is ready too. Capacity and an atomic claim still govern when it starts.*
+
+**If the table reader disappears**, check whether its result was accepted before choosing a retry. [Recovery](resilience-and-recovery.md#recover-the-original-work) can preserve an accepted result even if its owner disappears.
 
 A directed acyclic graph (DAG) connects operations through dependencies. Independent steps can progress concurrently. Dependent steps wait for the required state and results. The engine coordinates durable step state, atomic claims, retry, waiting, cancellation, retention, and terminal convergence.
 

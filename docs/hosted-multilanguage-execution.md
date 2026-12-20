@@ -6,9 +6,11 @@
 
 [![Pinned functions](../assets/badges/pinned-functions0.svg)](#a-client-selects-work-the-receiver-selects-a-compatible-worker)
 
-[![A compatible worker runs pinned code. The journal retains its accepted result until the DAG applies it.](../assets/diagrams/workers.png)](../assets/diagrams/workers.png)
+[![A client submits a graph. The Runtime checks the worker binding and accepts the returned result. An interpreter mismatch fails compatibility.](../assets/diagrams/workers.png)](../assets/diagrams/workers.png)
 
-*Illustrative execution flow · A compatible worker runs pinned code. The journal retains its accepted result until the DAG applies it.*
+*A compatible worker invokes the function. The receiver can record its answer before applying it to the graph.*
+
+**What if the receiver fails between those actions?** The [restart exercise](artifacts-and-large-payloads.md#after-result-acceptance) follows a retained Python result through that gap. The [Docker suite](validation-and-evidence.md#hosted-execution) tests the client and worker combinations separately.
 
 Python and TypeScript sources and compiled .NET assemblies execute against immutable publication and dependency material. Supported packaging includes Python wheel bundles, locked Node bundles, and managed .NET assembly closures. Runtime execution does not dynamically resolve packages from a public registry.
 

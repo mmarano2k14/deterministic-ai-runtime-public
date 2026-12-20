@@ -6,9 +6,11 @@
 
 [![Agent workflows](../assets/badges/agent-workflows0.svg)](#interactive-ai-agent-with-human-review)
 
-[![A model proposes an experiment. A policy check and human approval precede the child tool call and verification.](../assets/diagrams/application.png)](../assets/diagrams/application.png)
+[![The application chooses how to resolve conflicting figures. The Runtime checks the proposed child and records decisions.](../assets/diagrams/application.png)](../assets/diagrams/application.png)
 
-*Illustrative execution flow · A model proposes an experiment. A policy check and human approval precede the child tool call and verification.*
+*The source may justify a correction or leave the discrepancy open. The application interprets the finding. The Runtime preserves the path to that finding.*
+
+The report is an illustration. The [documentary application](#documentary-research-with-dynamic-child-dags) and the [interactive review](#interactive-ai-agent-with-human-review) exercise these capabilities in separate settings.
 
 ## Interactive AI agent with human review
 
@@ -35,6 +37,14 @@ The investigation can stop when the evidence is conclusive or propose another ma
 ## Document processing with artifacts
 
 Imagine reviewing a large supplier report. Upload the source once, bind the reference to a published graph and let a child check a disputed figure. A reviewer can authorize a follow-up. Return the signed-off report as an output reference and verify its digest on download. This example combines the [tested artifact primitives](artifacts-and-large-payloads.md) into an illustrative business workflow.
+
+## Where inference happens
+
+| Decision | Responsible party |
+|---|---|
+| Which model should examine the discrepancy? | Application code or its configured step selects the integration. The documentary example can use a local model for the first selection. |
+| Who produces and interprets the answer? | The configured model performs inference. Application logic interprets the output and can propose a tool call or a child. |
+| What if a tool call times out? | The calling step needs [effect evidence](persistence-replay-and-audit.md#when-a-tool-may-already-have-acted) before repeating an uncertain action. A model recommendation cannot settle whether the tool already acted. |
 
 ## Integrating an agent framework
 

@@ -6,9 +6,11 @@
 
 [![Versioned input](../assets/badges/versioned-input0.svg)](#a-decision-stays-attached-to-the-work-that-was-reviewed)
 
-[![Policy requires review. The Runtime persists the wait, checks the reviewer and applies accepted input to the same execution.](../assets/diagrams/review.png)](../assets/diagrams/review.png)
+[![The Runtime checks reviewer permission and the wait identifier. A stale reply leaves the newer proposal pending.](../assets/diagrams/review.png)](../assets/diagrams/review.png)
 
-*Illustrative execution flow · Policy requires review. The Runtime persists the wait, checks the reviewer and applies accepted input to the same execution.*
+*An approval belongs to the version the person saw. If a correction changes while the review window is open, fetch the current wait before replying.*
+
+**Approval has a narrow scope.** The reviewer decides the pending question. The caller still needs [permission to retrieve the output](governance-and-tenant-isolation.md#three-different-permissions). The [interactive application](application-patterns.md#interactive-ai-agent-with-human-review) shows where review sits between model steps.
 
 Human Approval is an execution capability. An application can require a person to review a proposed action, resolve an ambiguity, accept a conclusion, or provide missing information before the workflow proceeds.
 
@@ -31,11 +33,21 @@ A reviewer opens a proposed experiment. While the page is idle, another authoriz
 <details><summary>Illustrative client logic</summary>
 
 ```text
-review = read_authorized_wait(execution)
-decision = show_proposal_and_collect_response(review)
-if current_wait(execution) matches review.identity
-    submit_decision(execution, review.identity, decision)
-read_retained_disposition(execution, review.identity)
+review = read_authorized_wait(
+    execution
+)
+decision =
+    show_proposal_and_collect_response(
+        review
+    )
+if current_wait(execution)
+    matches review.identity
+    submit_decision(
+        execution, review.identity, decision
+    )
+read_retained_disposition(
+    execution, review.identity
+)
 observe_continuation(execution)
 ```
 

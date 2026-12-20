@@ -6,9 +6,11 @@
 
 [![Crash Recovery](../assets/badges/crash-recovery0.svg)](#recover-the-original-work)
 
-[![Runtime A loses ownership after step one. Runtime B resumes step two under the same execution identity.](../assets/diagrams/recovery.png)](../assets/diagrams/recovery.png)
+[![The execution ID stays fixed as authority passes from A to B. A late reply from A cannot advance the graph.](../assets/diagrams/recovery.png)](../assets/diagrams/recovery.png)
 
-*Illustrative execution flow · Runtime A loses ownership after step one. Runtime B resumes step two under the same execution identity.*
+*Look for a change in owner alongside an unchanged execution ID. The successor checks accepted work before claiming what remains.*
+
+**Suppose the report was approved just before failure.** Keep the recorded decision. If a publication request may already have reached an external system, [reconcile its effect](persistence-replay-and-audit.md#when-a-tool-may-already-have-acted) before sending another. The [process-kill checks](validation-and-evidence.md#native-adversarial-recovery-matrix) measure identity continuity.
 
 Crash recovery is organized around durable work and exact failure scope. The system must distinguish a failed physical receiver from the execution it was carrying, and identify which other work was never affected.
 

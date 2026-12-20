@@ -6,9 +6,11 @@
 
 [![Dynamic Child DAG](../assets/badges/dynamic-child-dag0.svg)](#from-results-to-the-next-wave)
 
-[![Parent A parks while child B delegates to C. The result returns through B and wakes A once.](../assets/diagrams/delegation.png)](../assets/diagrams/delegation.png)
+[![The root delegates to a child that delegates again. While parked, the parent frees its slot until a retained result permits one logical wake.](../assets/diagrams/delegation.png)](../assets/diagrams/delegation.png)
 
-*Illustrative execution flow · Parent A parks while child B delegates to C. The result returns through B and wakes A once.*
+*Read the tree for ancestry and the lower line for timing. A grandchild inherits limits. It cannot grant the root more time.*
+
+**Try the boundary case.** The source check has finished, but the parent is still waiting. Look for the child result and the parent’s wake receipt separately. [Compare both failure windows](#two-failures-around-a-wake) with the [governed matrix](validation-and-evidence.md#governed-delegation).
 
 A static Child DAG binds a known subgraph at publication. Dynamic delegation lets a discovery step choose the next authorized work after it sees a result.
 
@@ -52,6 +54,8 @@ The governed qualification includes a **root, child, and grandchild**, with resu
 | Wake applied, delivery still pending | Deliver the existing queue item to a compatible receiver in the same assignment. Preserve the continuation, parent step version and child result. |
 
 Both cases ran over HTTP and gRPC in process and Kubernetes pools. The first scenario reached a replay-ready parent with one child. The second preserved the original continuation after the parent step had already advanced.
+
+**If two observers see the same completed child**, both can detect the outstanding obligation. Check the consumed wake and parent step version before scheduling more work. The logical continuation belongs to the recorded wait. The number of observers does not determine the number of continuations.
 
 ## When two requests race
 

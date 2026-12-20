@@ -6,9 +6,11 @@
 
 [![.NET + C#](../assets/badges/net-c0.svg)](#trace-a-call-across-the-stack)
 
-[![Clients use MCP, receivers use HTTP or gRPC and operators use the React Console.](../assets/diagrams/stack.png)](../assets/diagrams/stack.png)
+[![The SDK submits work, the engine controls transitions, Redis coordinates active claims and MongoDB retains the evidence.](../assets/diagrams/stack.png)](../assets/diagrams/stack.png)
 
-*Conceptual architecture · Clients use MCP, receivers use HTTP or gRPC and operators use the React Console.*
+*During a reconnect, the notification tells the browser to refresh. A scoped REST read supplies the state it may display.*
+
+For a concrete example, [trace a Python call](#trace-a-call-across-the-stack) and compare it with [the Console refresh path](live-control-center.md#real-time-updates-with-source-context).
 
 | Layer | Technologies and mechanisms |
 | --- | --- |

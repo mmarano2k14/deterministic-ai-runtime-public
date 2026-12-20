@@ -6,9 +6,11 @@
 
 [![Simultaneous pools](../assets/badges/simultaneous-pools0.svg)](#processhostpool)
 
-[![One controller selects exact members in two active pools. Each illustrated host or Pod contains two independent runtimes.](../assets/diagrams/pools.png)](../assets/diagrams/pools.png)
+[![A controller selects runtimes within a process host or a Kubernetes Pod. Either physical boundary can contain several runtimes.](../assets/diagrams/pools.png)](../assets/diagrams/pools.png)
 
-*Conceptual architecture · One controller selects exact members in two active pools. Each illustrated host or Pod contains two independent runtimes.*
+*Count the members inside the failed host or Pod before estimating impact. The transport alone cannot identify which runtimes disappeared.*
+
+Compare the [recorded process and Pod losses](resilience-and-recovery.md#two-physical-losses-during-one-recovery) with the [native matrix](validation-and-evidence.md#native-adversarial-recovery-matrix). A lost physical member and a recovered shared run have different units.
 
 The Runtime separates the execution contract from the physical hosting model. The same logical work can be managed through local instances, real processes, or Kubernetes-hosted capacity using the corresponding configured providers.
 

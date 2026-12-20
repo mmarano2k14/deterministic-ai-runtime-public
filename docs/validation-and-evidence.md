@@ -6,9 +6,11 @@
 
 [![Recorded scenarios](../assets/badges/recorded-scenarios0.svg)](#native-adversarial-recovery-matrix)
 
-[![The native matrix counts 36 rows, dynamic delegation counts 28 cells and Docker SDK execution counts 37 scenarios.](../assets/diagrams/evidence.png)](../assets/diagrams/evidence.png)
+[![Only the 1,296 parents count toward native replay. Recovery, delegation and Docker use different scenario definitions.](../assets/diagrams/evidence.png)](../assets/diagrams/evidence.png)
 
-*Recorded qualification scopes · The native matrix counts 36 rows, dynamic delegation counts 28 cells and Docker SDK execution counts 37 scenarios.*
+*Start with the unit. A parent replay proof, a delegation cell and a language pair answer different questions.*
+
+[Check the recovery contract](resilience-and-recovery.md#recover-the-original-work) · [Follow a child result](agentic-orchestration.md#two-failures-around-a-wake) · [Inspect download refusals](artifacts-and-large-payloads.md#dedicated-host-results)
 
 [![36/36 adversarial](../assets/badges/36-36-adversarial2.svg)](validation-and-evidence.md#native-adversarial-recovery-matrix) [![28/28 dynamic](../assets/badges/28-28-dynamic2.svg)](validation-and-evidence.md#governed-delegation) [![37/37 Docker SDK](../assets/badges/37-37-docker-sdk2.svg)](validation-and-evidence.md#hosted-execution)
 
@@ -17,6 +19,8 @@ Each result belongs to a recorded local scenario. The units vary from test cases
 [Native matrix](#native-adversarial-recovery-matrix) · [Delegation](#governed-delegation) · [Warm capacity](#warm-capacity) · [Hosted execution](#hosted-execution) · [Clients](#installed-clients) · [Console](#console-and-applications)
 
 ## Native adversarial recovery matrix
+
+The [ownership transition](resilience-and-recovery.md#recover-the-original-work) and the [replay result](persistence-replay-and-audit.md#what-replay-checks) have separate checks. Dedicated recursive-child replay was outside this matrix.
 
 Each profile ran a baseline, early loss, child invocation, continuation consumption, failures at depths two and three, and three seeded orderings.
 
@@ -125,7 +129,7 @@ The document receipts establish client results. They do not independently identi
 
 ## Application mandates
 
-The operator reported the following checks from an isolated Docker exercise with synthetic direct-root artifact work. Several checks observe the same execution at different points. The dispatch counts describe Python invocations. The 15 DAG steps include the final publication step.
+The operator reported the following checks for eligible application identities in an isolated local Docker ProcessHostPool exercise with synthetic direct-root artifact work. Several checks observe the same execution at different points. The dispatch counts describe Python invocations. The 15 DAG steps include the final publication step.
 
 | Check | Recorded observation |
 |---|---|

@@ -6,9 +6,11 @@
 
 [![Durable Trace](../assets/badges/durable-trace0.svg)](#evidence-has-several-complementary-views)
 
-[![Correlate the failed member, ownership decision and resumed step before checking the final result.](../assets/diagrams/forensics.png)](../assets/diagrams/forensics.png)
+[![Correlate the dispatch for the shared run with decisions on the execution and the receiver observed for each attempt.](../assets/diagrams/forensics.png)](../assets/diagrams/forensics.png)
 
-*Conceptual architecture · Correlate the failed member, ownership decision and resumed step before checking the final result.*
+*Start with the dispatch record. Match the decision to the exact receiver incarnation, then check the recovery outcome independently.*
+
+**A replacement appears in the registry.** This establishes membership at an observation time. To show that the report resumed, find the transfer for the original execution and its next accepted step. [Compare the recovery view](live-control-center.md#shared-work-and-recovery).
 
 A shared request can pass through several physical receivers. Start from the durable execution, follow its parent and child relations, then identify the receiver incarnation that held authority at each transition.
 

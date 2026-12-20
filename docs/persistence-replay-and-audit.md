@@ -6,9 +6,11 @@
 
 [![Replay & Audit](../assets/badges/replay-audit0.svg)](#what-replay-checks)
 
-[![Audit replay compares retained fingerprints. The ledger, trace and forensics explain how the recorded outcome arose.](../assets/diagrams/replay.png)](../assets/diagrams/replay.png)
+[![A recorded model response and snapshot support replay without another invocation.](../assets/diagrams/replay.png)](../assets/diagrams/replay.png)
 
-*Conceptual architecture · Audit replay compares retained fingerprints. The ledger, trace and forensics explain how the recorded outcome arose.*
+*The upper sequence includes the call. The lower sequence can check agreement only when the required evidence survives retention.*
+
+**Three questions, three operations.** Read a journal to find the accepted result. Replay the retained root to check how it reached its terminal state. Submit new work only when a fresh answer is intended. A new call can produce a different answer or repeat an external effect.
 
 Recovery continues interrupted work. Replay examines retained execution state and the decisions and results that led to it.
 

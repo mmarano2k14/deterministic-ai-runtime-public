@@ -2,13 +2,20 @@
 
 [Executive overview](../README.md) · [Architecture](architecture.md) · [Engineering evidence](validation-and-evidence.md) · [Live console](live-control-center.md)
 
-[![An SDK submits work over MCP. The controller selects a receiver, workers claim steps and the Console reads state and evidence through the Admin API.](../assets/diagrams/platform.png)](../assets/diagrams/platform.png)
-
-*Conceptual architecture · An SDK submits work over MCP. The controller selects a receiver, workers claim steps and the Console reads state and evidence through the Admin API.*
-
 ## Choose a route
 
-[Execution and control](#execution-and-control) · [Integration and authority](#integration-and-authority) · [Operations and evidence](#operations-and-evidence)
+| First question | Follow the evidence |
+|---|---|
+| What survives a worker failure? | [Mission](../README.md#follow-a-mission) → [Recovery](resilience-and-recovery.md) → [Results](validation-and-evidence.md#native-adversarial-recovery-matrix) |
+| Where does execution authority live? | [Architecture](architecture.md) → [Distributed control](distributed-control-plane.md) → [Governance](governance-and-tenant-isolation.md) |
+| How do I submit a document and retrieve its result? | [SDK](sdk-and-mcp.md) → [Artifacts](artifacts-and-large-payloads.md) → [Example](application-patterns.md#document-processing-with-artifacts) → [Authorized read](governance-and-tenant-isolation.md#three-different-permissions) |
+| How can an agent delegate safely? | [Child DAGs](agentic-orchestration.md) → [Limits](agentic-orchestration.md#delegation-has-explicit-limits) → [Review](human-in-the-loop.md) → [Continuation](agentic-orchestration.md#two-failures-around-a-wake) |
+| Why is this execution waiting? | [Console](live-control-center.md#gallery) → [Placement](distributed-control-plane.md#why-free-slots-can-coexist-with-queued-work) → [Recovery](resilience-and-recovery.md) |
+| Can another tenant read this result? | [Rights](governance-and-tenant-isolation.md) → [Refusals](artifacts-and-large-payloads.md#dedicated-host-results) → [History](observability-and-forensics.md) → [Replay](persistence-replay-and-audit.md) |
+
+### Browse by role
+
+[Open the platform map](../assets/diagrams/platform.png) · [Execution and control](#execution-and-control) · [Integration and authority](#integration-and-authority) · [Operations and evidence](#operations-and-evidence)
 
 | Reader | Start here |
 |---|---|
