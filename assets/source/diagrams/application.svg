@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="372" viewBox="0 0 800 372" role="img">
+  <title>Who resolves a disagreement in the report?</title>
+  <rect x="0" y="0" width="800" height="372" rx="0" fill="#0a1629" stroke="none"/>
+  <rect x="0" y="0" width="800" height="81" rx="0" fill="#12253d" stroke="none"/>
+  <rect x="24" y="20" width="46" height="42" rx="9" fill="#55defa" stroke="none"/>
+  <text x="47" y="48" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="20" fill="#0a1629">12</text>
+  <text x="86" y="50" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="26" fill="#f5f8ff">Who resolves a disagreement in the report?</text>
+  <path d="M24 81L776 81" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="774" y="48" text-anchor="end" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">APPLICATION</text>
+  <circle cx="145" cy="150" r="36" stroke="#ffcc76" stroke-width="2" fill="#322a26"/>
+  <path transform="translate(124.84 129.84) scale(1.44000)" d="M5 2H15L21 8V26H5Z M15 2V8H21 M9 13H17M9 17H17M9 21H13" stroke="#ffcc76" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="145" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="19" fill="#f5f8ff">Conflicting figures</text>
+  <circle cx="400" cy="150" r="36" stroke="#c3a6ff" stroke-width="2" fill="#282346"/>
+  <path transform="translate(379.84 129.84) scale(1.44000)" d="M4 8H24Q26 8 26 10V21Q26 23 24 23H4Q2 23 2 21V10Q2 8 4 8M14 8V3M12 3H16M9 13V16M19 13V16M11 19H17" stroke="#c3a6ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="400" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="19" fill="#f5f8ff">Delegate a check</text>
+  <circle cx="655" cy="150" r="36" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(634.84 129.84) scale(1.44000)" d="M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12M19 19L26 26M8 12L11 15L16 9" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="655" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="19" fill="#f5f8ff">Verify the result</text>
+  <path d="M185 150L353 150" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M359 150l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <path d="M440 150L608 150" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M614 150l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <rect x="24" y="248" width="752" height="49" rx="8" fill="#12253d" stroke="none"/>
+  <text x="42" y="279" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#c3a6ff">APPLICATION</text>
+  <text x="180" y="279" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="17" fill="#f5f8ff">Choose a source, interpret the answer and propose a correction.</text>
+  <text x="42" y="335" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">RUNTIME</text>
+  <text x="180" y="335" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="17" fill="#f5f8ff">Check child limits, record the decision and scope result access.</text>
+</svg>

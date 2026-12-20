@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="398" viewBox="0 0 800 398" role="img">
+  <title>Who may act on the same execution?</title>
+  <rect x="0" y="0" width="800" height="398" rx="0" fill="#0a1629" stroke="none"/>
+  <rect x="0" y="0" width="800" height="81" rx="0" fill="#12253d" stroke="none"/>
+  <rect x="24" y="20" width="46" height="42" rx="9" fill="#55defa" stroke="none"/>
+  <text x="47" y="48" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="20" fill="#0a1629">07</text>
+  <text x="86" y="50" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="26" fill="#f5f8ff">Who may act on the same execution?</text>
+  <path d="M24 81L776 81" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="774" y="48" text-anchor="end" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">AUTHORITY</text>
+  <text x="36" y="118" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">ACTOR</text>
+  <text x="252" y="118" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">OPERATION</text>
+  <text x="465" y="118" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">RUNTIME CHECK</text>
+  <rect x="24" y="129" width="752" height="46" rx="6" fill="#12253d" stroke="none"/>
+  <path transform="translate(37.5 139.5) scale(0.82143)" d="M8 7L1 14L8 21M20 7L27 14L20 21M17 3L11 25" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="74" y="157" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Application</text>
+  <text x="252" y="157" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="17" fill="#c2d2e8">Submit document</text>
+  <text x="465" y="157" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#55defa">Identity, tenant and RBAC</text>
+  <path transform="translate(37.5 190.5) scale(0.82143)" d="M4 8H24Q26 8 26 10V21Q26 23 24 23H4Q2 23 2 21V10Q2 8 4 8M14 8V3M12 3H16M9 13V16M19 13V16M11 19H17" stroke="#c3a6ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="74" y="208" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Agent</text>
+  <text x="252" y="208" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="17" fill="#c2d2e8">Propose child</text>
+  <text x="465" y="208" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#c3a6ff">Catalog and inherited limits</text>
+  <rect x="24" y="231" width="752" height="46" rx="6" fill="#12253d" stroke="none"/>
+  <path transform="translate(37.5 241.5) scale(0.82143)" d="M9 8A5 5 0 1 1 19 8A5 5 0 1 1 9 8 M3 25Q3 16 14 16Q25 16 25 25Z" stroke="#ffcc76" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="74" y="259" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Reviewer</text>
+  <text x="252" y="259" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="17" fill="#c2d2e8">Approve change</text>
+  <text x="465" y="259" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#ffcc76">Permission and exact wait</text>
+  <path transform="translate(37.5 292.5) scale(0.82143)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="74" y="310" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Scoped reader</text>
+  <text x="252" y="310" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="17" fill="#c2d2e8">Read result</text>
+  <text x="465" y="310" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#66e6bd">Allowed within granted scope</text>
+  <rect x="24" y="333" width="752" height="46" rx="6" fill="#12253d" stroke="none"/>
+  <path transform="translate(37.5 343.5) scale(0.82143)" d="M6 6L22 22M22 6L6 22" stroke="#ffcc76" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="74" y="361" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Foreign tenant</text>
+  <text x="252" y="361" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="17" fill="#c2d2e8">Use a copied ID</text>
+  <text x="465" y="361" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#ffcc76">Denied across tenant boundary</text>
+</svg>

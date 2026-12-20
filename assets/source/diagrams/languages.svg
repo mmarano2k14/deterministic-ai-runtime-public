@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="416" viewBox="0 0 800 416" role="img">
+  <title>Can client and worker languages differ?</title>
+  <rect x="0" y="0" width="800" height="416" rx="0" fill="#0a1629" stroke="none"/>
+  <rect x="0" y="0" width="800" height="81" rx="0" fill="#12253d" stroke="none"/>
+  <rect x="24" y="20" width="46" height="42" rx="9" fill="#55defa" stroke="none"/>
+  <text x="47" y="48" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="20" fill="#0a1629">08</text>
+  <text x="86" y="50" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="26" fill="#f5f8ff">Can client and worker languages differ?</text>
+  <path d="M24 81L776 81" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="774" y="48" text-anchor="end" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">SDKs</text>
+  <text x="32" y="123" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">DOCKER   /   PROCESSHOSTPOOL</text>
+  <text x="550" y="123" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#c3a6ff">HOSTED WORKER</text>
+  <text x="347" y="165" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="18" fill="#c3a6ff">.NET</text>
+  <rect x="24" y="183" width="752" height="46" rx="6" fill="#12253d" stroke="none"/>
+  <path transform="translate(37.5 193.5) scale(0.82143)" d="M8 7L1 14L8 21M20 7L27 14L20 21M17 3L11 25" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="76" y="211" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="18" fill="#f5f8ff">.NET client</text>
+  <circle cx="347" cy="205" r="15" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(338.6 196.6) scale(0.60000)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="527" cy="205" r="15" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(518.6 196.6) scale(0.60000)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="707" cy="205" r="15" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(698.6 196.6) scale(0.60000)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="527" y="165" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="18" fill="#c3a6ff">TypeScript</text>
+  <path transform="translate(37.5 248.5) scale(0.82143)" d="M8 7L1 14L8 21M20 7L27 14L20 21M17 3L11 25" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="76" y="266" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="18" fill="#f5f8ff">TypeScript client</text>
+  <circle cx="347" cy="260" r="15" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(338.6 251.6) scale(0.60000)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="527" cy="260" r="15" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(518.6 251.6) scale(0.60000)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="707" cy="260" r="15" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(698.6 251.6) scale(0.60000)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="707" y="165" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="18" fill="#c3a6ff">Python</text>
+  <rect x="24" y="293" width="752" height="46" rx="6" fill="#12253d" stroke="none"/>
+  <path transform="translate(37.5 303.5) scale(0.82143)" d="M8 7L1 14L8 21M20 7L27 14L20 21M17 3L11 25" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="76" y="321" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="18" fill="#f5f8ff">Python client</text>
+  <circle cx="347" cy="315" r="15" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(338.6 306.6) scale(0.60000)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="527" cy="315" r="15" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(518.6 306.6) scale(0.60000)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="707" cy="315" r="15" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(698.6 306.6) scale(0.60000)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M25 352L775 352" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="36" y="390" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="21" fill="#66e6bd">9 language pairs</text>
+  <text x="270" y="390" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="18" fill="#c2d2e8">within a qualification of 37 scenarios</text>
+</svg>

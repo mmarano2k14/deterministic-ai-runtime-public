@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="368" viewBox="0 0 800 368" role="img">
+  <title>Can work continue after disconnect?</title>
+  <rect x="0" y="0" width="800" height="368" rx="0" fill="#0a1629" stroke="none"/>
+  <rect x="0" y="0" width="800" height="81" rx="0" fill="#12253d" stroke="none"/>
+  <rect x="24" y="20" width="46" height="42" rx="9" fill="#55defa" stroke="none"/>
+  <text x="47" y="48" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="20" fill="#0a1629">07b</text>
+  <text x="86" y="50" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="26" fill="#f5f8ff">Can work continue after disconnect?</text>
+  <path d="M24 81L776 81" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="774" y="48" text-anchor="end" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">MANDATE</text>
+  <text x="30" y="115" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">LOCAL PROCESSHOSTPOOL   /   ELIGIBLE APPLICATION   /   DIRECT ROOT DAG ARTIFACT</text>
+  <text x="245" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#c2d2e8">Admission</text>
+  <text x="448" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#c2d2e8">Processing</text>
+  <text x="658" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#c2d2e8">Later read</text>
+  <path transform="translate(30.0 196.0) scale(0.85714)" d="M8 7L1 14L8 21M20 7L27 14L20 21M17 3L11 25" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="66" y="214" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Client</text>
+  <path d="M329 208L356 208" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M362 208l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <text x="245" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Authenticate</text>
+  <path d="M532 208L559 208" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M565 208l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <text x="448" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Disconnect</text>
+  <text x="658" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Authenticate again</text>
+  <path transform="translate(30.0 281.0) scale(0.85714)" d="M3 4H11V11H3Z M17 17H25V24H17Z M7 11V20H17 M11 7H21V12" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="66" y="299" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Runtime</text>
+  <path d="M329 293L356 293" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M362 293l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <text x="245" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Check RBAC</text>
+  <path d="M532 293L559 293" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M565 293l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <text x="448" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Valid mandate</text>
+  <text x="658" y="299" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Check read scope</text>
+  <path d="M25 247L775 247" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="400" y="345" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="16" fill="#55defa">Private execution context stays with the Runtime. Each new request needs authority.</text>
+</svg>

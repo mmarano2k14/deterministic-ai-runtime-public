@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="349" viewBox="0 0 800 349" role="img">
+  <title>Who accepts a hosted function result?</title>
+  <rect x="0" y="0" width="800" height="349" rx="0" fill="#0a1629" stroke="none"/>
+  <rect x="0" y="0" width="800" height="81" rx="0" fill="#12253d" stroke="none"/>
+  <rect x="24" y="20" width="46" height="42" rx="9" fill="#55defa" stroke="none"/>
+  <text x="47" y="48" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="20" fill="#0a1629">17</text>
+  <text x="86" y="50" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="26" fill="#f5f8ff">Who accepts a hosted function result?</text>
+  <path d="M24 81L776 81" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="774" y="48" text-anchor="end" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">HOSTING</text>
+  <circle cx="110" cy="151" r="30" stroke="#55defa" stroke-width="2" fill="#103346"/>
+  <path transform="translate(93.2 134.2) scale(1.20000)" d="M8 7L1 14L8 21M20 7L27 14L20 21M17 3L11 25" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="110" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="19" fill="#f5f8ff">Client SDK</text>
+  <text x="110" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Submit graph</text>
+  <path d="M144 151L263 151" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M269 151l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <circle cx="303" cy="151" r="30" stroke="#55defa" stroke-width="2" fill="#103346"/>
+  <path transform="translate(286.2 134.2) scale(1.20000)" d="M3 4H11V11H3Z M17 17H25V24H17Z M7 11V20H17 M11 7H21V12" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="303" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="19" fill="#f5f8ff">Runtime</text>
+  <text x="303" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Check binding</text>
+  <path d="M337 151L456 151" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M462 151l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <circle cx="496" cy="151" r="30" stroke="#c3a6ff" stroke-width="2" fill="#282346"/>
+  <path transform="translate(479.2 134.2) scale(1.20000)" d="M3 4H25V13H3Z M3 16H25V25H3Z M7 8H10M7 20H10 M21 8H21.1M21 20H21.1" stroke="#c3a6ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="496" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="19" fill="#f5f8ff">Hosted worker</text>
+  <text x="496" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Invoke function</text>
+  <path d="M530 151L649 151" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M655 151l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <circle cx="689" cy="151" r="30" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(672.2 134.2) scale(1.20000)" d="M5 2H24V26H5Z M10 2V26M14 8H20M14 13H20M14 18H18 M2 7H6M2 14H6M2 21H6" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="689" y="214" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="19" fill="#f5f8ff">Runtime</text>
+  <text x="689" y="240" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Accept result</text>
+  <path d="M24 271L776 271" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="56" cy="307" r="18" stroke="#ffcc76" stroke-width="2" fill="#322a26"/>
+  <path transform="translate(45.92 296.92) scale(0.72000)" d="M6 6L22 22M22 6L6 22" stroke="#ffcc76" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="92" y="313" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="18" fill="#ffcc76">A mismatched Python interpreter fails the compatibility check.</text>
+</svg>

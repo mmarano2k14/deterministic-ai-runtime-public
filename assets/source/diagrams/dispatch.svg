@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="397" viewBox="0 0 800 397" role="img">
+  <title>Why is a queued run still waiting?</title>
+  <rect x="0" y="0" width="800" height="397" rx="0" fill="#0a1629" stroke="none"/>
+  <rect x="0" y="0" width="800" height="81" rx="0" fill="#12253d" stroke="none"/>
+  <rect x="24" y="20" width="46" height="42" rx="9" fill="#55defa" stroke="none"/>
+  <text x="47" y="48" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="20" fill="#0a1629">13</text>
+  <text x="86" y="50" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="26" fill="#f5f8ff">Why is a queued run still waiting?</text>
+  <path d="M24 81L776 81" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="774" y="48" text-anchor="end" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">DISPATCH</text>
+  <text x="28" y="119" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#ffcc76">01</text>
+  <text x="65" y="119" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="20" fill="#f5f8ff">No eligible slot</text>
+  <text x="331" y="119" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="17" fill="#c2d2e8">Keep the original queue item</text>
+  <rect x="32" y="143" width="172" height="66" rx="12" fill="#12253d" stroke="#45617e"/>
+  <path transform="translate(54.5 163.5) scale(0.89286)" d="M5 2H15L21 8V26H5Z M15 2V8H21 M9 13H17M9 17H17M9 21H13" stroke="#c2d2e8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path transform="translate(104.5 163.5) scale(0.89286)" d="M5 2H15L21 8V26H5Z M15 2V8H21 M9 13H17M9 17H17M9 21H13" stroke="#c2d2e8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path transform="translate(154.5 163.5) scale(0.89286)" d="M5 2H15L21 8V26H5Z M15 2V8H21 M9 13H17M9 17H17M9 21H13" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M206 176L300 176" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M306 176l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <circle cx="334" cy="176" r="24" stroke="#ffcc76" stroke-width="2" fill="#322a26"/>
+  <path transform="translate(320.56 162.56) scale(0.96000)" d="M4 3H24M4 25H24M7 3V8L21 20V25M21 3V8L7 20V25M11 7H17" stroke="#ffcc76" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="374" y="182" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="17" fill="#ffcc76">Stay queued</text>
+  <path transform="translate(600.0 161.0) scale(1.07143)" d="M3 4H25V13H3Z M3 16H25V25H3Z M7 8H10M7 20H10 M21 8H21.1M21 20H21.1" stroke="#ffcc76" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="643" y="182" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Full</text>
+  <text x="28" y="264" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#66e6bd">02</text>
+  <text x="65" y="264" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="20" fill="#f5f8ff">Capacity available</text>
+  <text x="331" y="264" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="17" fill="#c2d2e8">Reserve once for the selected receiver</text>
+  <rect x="32" y="288" width="172" height="66" rx="12" fill="#12253d" stroke="#45617e"/>
+  <path transform="translate(54.5 308.5) scale(0.89286)" d="M5 2H15L21 8V26H5Z M15 2V8H21 M9 13H17M9 17H17M9 21H13" stroke="#c2d2e8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path transform="translate(104.5 308.5) scale(0.89286)" d="M5 2H15L21 8V26H5Z M15 2V8H21 M9 13H17M9 17H17M9 21H13" stroke="#c2d2e8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path transform="translate(154.5 308.5) scale(0.89286)" d="M5 2H15L21 8V26H5Z M15 2V8H21 M9 13H17M9 17H17M9 21H13" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M206 321L300 321" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M306 321l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <circle cx="334" cy="321" r="24" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(320.56 307.56) scale(0.96000)" d="M5 12H23V25H5Z M8 12V8A6 6 0 0 1 20 8V12 M14 17V20" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="374" y="327" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="17" fill="#66e6bd">Reserved</text>
+  <path d="M478 321L578 321" stroke="#66e6bd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M584 321l-9 5l0 -10Z" stroke="#66e6bd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#66e6bd"/>
+  <path transform="translate(600.0 306.0) scale(1.07143)" d="M3 4H25V13H3Z M3 16H25V25H3Z M7 8H10M7 20H10 M21 8H21.1M21 20H21.1" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="643" y="327" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Receiver B</text>
+  <path d="M24 226L776 226" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="400" y="379" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="16" fill="#c2d2e8">One SharedRun identity across both observations.</text>
+</svg>

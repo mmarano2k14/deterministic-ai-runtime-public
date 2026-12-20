@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220" role="img">
+  <title>How does a submission reach a worker?</title>
+  <rect x="0" y="0" width="800" height="220" rx="0" fill="#0a1629" stroke="none"/>
+  <circle cx="110" cy="56" r="28" stroke="#55defa" stroke-width="2" fill="#103346"/>
+  <path transform="translate(94.32 40.32) scale(1.12000)" d="M8 7L1 14L8 21M20 7L27 14L20 21M17 3L11 25" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="110" y="113" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="20" fill="#f5f8ff">SDK</text>
+  <text x="110" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Submit via MCP</text>
+  <path d="M142 56L265 56" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M271 56l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <circle cx="303" cy="56" r="28" stroke="#55defa" stroke-width="2" fill="#103346"/>
+  <path transform="translate(287.32 40.32) scale(1.12000)" d="M14 2L25 6V12Q25 21 14 26Q3 21 3 12V6Z M9 13L13 17L20 10" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="303" y="113" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="20" fill="#f5f8ff">Controller</text>
+  <text x="303" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Reserve capacity</text>
+  <path d="M335 56L458 56" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M464 56l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <circle cx="496" cy="56" r="28" stroke="#c3a6ff" stroke-width="2" fill="#282346"/>
+  <path transform="translate(480.32 40.32) scale(1.12000)" d="M3 4H25V13H3Z M3 16H25V25H3Z M7 8H10M7 20H10 M21 8H21.1M21 20H21.1" stroke="#c3a6ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="496" y="113" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="20" fill="#f5f8ff">Pool receiver</text>
+  <text x="496" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Claim ready work</text>
+  <path d="M528 56L651 56" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M657 56l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <circle cx="689" cy="56" r="28" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(673.32 40.32) scale(1.12000)" d="M7 3L24 14L7 25Z" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="689" y="113" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="20" fill="#f5f8ff">Worker</text>
+  <text x="689" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Run function</text>
+  <rect x="25" y="162" width="750" height="42" rx="7" fill="#12253d" stroke="none"/>
+  <text x="47" y="188" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">ACTIVE</text>
+  <text x="123" y="189" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">Redis coordinates claims</text>
+  <text x="409" y="188" text-anchor="start" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#66e6bd">RETAINED</text>
+  <text x="497" y="189" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="17" fill="#f5f8ff">MongoDB holds evidence</text>
+</svg>

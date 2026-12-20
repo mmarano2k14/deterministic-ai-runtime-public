@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="312" viewBox="0 0 800 312" role="img">
+  <title>Can the correction survive a crash?</title>
+  <rect x="0" y="0" width="800" height="312" rx="0" fill="#0a1629" stroke="none"/>
+  <rect x="0" y="0" width="800" height="81" rx="0" fill="#12253d" stroke="none"/>
+  <rect x="24" y="20" width="46" height="42" rx="9" fill="#55defa" stroke="none"/>
+  <text x="47" y="48" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="20" fill="#0a1629">00</text>
+  <text x="86" y="50" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="26" fill="#f5f8ff">Can the correction survive a crash?</text>
+  <path d="M24 81L776 81" stroke="#45617e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="774" y="48" text-anchor="end" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#55defa">MISSION</text>
+  <circle cx="96" cy="153" r="47" stroke="#12253d" stroke-width="2" fill="#12253d"/>
+  <rect x="68" y="120" width="44" height="59" rx="5" fill="#183a51" stroke="#45617e"/>
+  <path transform="translate(72.5 129.5) scale(1.67857)" d="M5 2H15L21 8V26H5Z M15 2V8H21 M9 13H17M9 17H17M9 21H13" stroke="#55defa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M147 153L190 153" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M196 153l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <text x="96" y="231" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="21" fill="#f5f8ff">Compare</text>
+  <text x="96" y="257" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Figures differ</text>
+  <circle cx="248" cy="153" r="47" stroke="#12253d" stroke-width="2" fill="#12253d"/>
+  <path d="M216 126h12v12 M280 126h-12v12" stroke="#c3a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="215" cy="126" r="4" stroke="#c3a6ff" stroke-width="2" fill="#c3a6ff"/>
+  <circle cx="281" cy="126" r="4" stroke="#c3a6ff" stroke-width="2" fill="#c3a6ff"/>
+  <path transform="translate(224.5 129.5) scale(1.67857)" d="M4 8H24Q26 8 26 10V21Q26 23 24 23H4Q2 23 2 21V10Q2 8 4 8M14 8V3M12 3H16M9 13V16M19 13V16M11 19H17" stroke="#c3a6ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M299 153L342 153" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M348 153l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <text x="248" y="231" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="21" fill="#f5f8ff">Delegate</text>
+  <text x="248" y="257" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Check source</text>
+  <circle cx="400" cy="153" r="47" stroke="#12253d" stroke-width="2" fill="#12253d"/>
+  <path transform="translate(376.5 129.5) scale(1.67857)" d="M9 8A5 5 0 1 1 19 8A5 5 0 1 1 9 8 M3 25Q3 16 14 16Q25 16 25 25Z" stroke="#ffcc76" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="424" cy="174" r="14" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(416.16 166.16) scale(0.56000)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M451 153L494 153" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M500 153l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <text x="400" y="231" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="21" fill="#f5f8ff">Approve</text>
+  <text x="400" y="257" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Record choice</text>
+  <circle cx="552" cy="153" r="47" stroke="#12253d" stroke-width="2" fill="#12253d"/>
+  <path transform="translate(522.5 123.5) scale(2.10714)" d="M3 4H25V13H3Z M3 16H25V25H3Z M7 8H10M7 20H10 M21 8H21.1M21 20H21.1" stroke="#8d765b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path transform="translate(528.5 129.5) scale(1.67857)" d="M4 3H17L10 15H17L12 26L25 10H18L22 3M4 3V10M3 17H6M3 22H7" stroke="#ffcc76" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M603 153L646 153" stroke="#55defa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M652 153l-9 5l0 -10Z" stroke="#55defa" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55defa"/>
+  <text x="552" y="231" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="21" fill="#f5f8ff">Interrupt</text>
+  <text x="552" y="257" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Worker lost</text>
+  <circle cx="704" cy="153" r="47" stroke="#12253d" stroke-width="2" fill="#12253d"/>
+  <path transform="translate(680.5 129.5) scale(1.67857)" d="M4 14L11 21L24 7" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="728" cy="174" r="14" stroke="#66e6bd" stroke-width="2" fill="#113439"/>
+  <path transform="translate(720.16 166.16) scale(0.56000)" d="M3 12A9 9 0 1 1 21 12A9 9 0 1 1 3 12M19 19L26 26M8 12L11 15L16 9" stroke="#66e6bd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="704" y="231" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="21" fill="#f5f8ff">Resume</text>
+  <text x="704" y="257" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="500" font-size="16" fill="#c2d2e8">Verify result</text>
+  <path d="M94 276V287H704V276" stroke="#66e6bd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="263" y="271" width="274" height="30" rx="0" fill="#0a1629" stroke="none"/>
+  <text x="400" y="292" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="15" fill="#66e6bd">ONE ROOT EXECUTION</text>
+</svg>
